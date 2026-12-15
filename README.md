@@ -3,7 +3,7 @@
 ### Cloud Engineering · Data Engineering · Backend Systems · AI Agents
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Reliable+Backend+Systems;Engineering+Cloud-Ready+Applications;Exploring+Data+Pipelines+%26+Automation;Building+Practical+AI+Agent+Workflows](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=850\&lines=Building+Reliable+Backend+Systems;Engineering+Cloud-Ready+Applications;Exploring+Data+Pipelines+%26+Automation;Building+Practical+AI+Agent+Workflows)" alt="Engineering focus" />
+&#x2\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Reliable+Backend+Systems;Engineering+Cloud-Ready+Applications;Exploring+Data+Pipelines+%26+Automation;Building+Practical+AI+Agent+Workflows](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=850\&lines=Building+Reliable+Backend+Systems;Engineering+Cloud-Ready+Applications;Exploring+Data+Pipelines+%26+Automation;Building+Practical+AI+Agent+Workflows)" alt="Engineering focus" />
 \</p>
 
 \<p align="center">
