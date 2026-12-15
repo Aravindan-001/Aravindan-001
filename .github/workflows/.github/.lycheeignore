@@ -1,0 +1,8 @@
+
+# Dynamic profile image services may block automated requests
+^https://streak-stats\.demolab\.com/
+^https://leetcard\.jacoblin\.cool/
+^https://komarev\.com/
+^https://skillicons\.dev/
+^https://capsule-render\.vercel\.app/
+^https://ghchart\.rshah\.org/
