@@ -1,0 +1,32 @@
+
+name: Generate Contribution Calendar
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  contributions:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Contribution Calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: Aravindan-001
+          template: classic
+          base: ""
+          filename: metrics-contributions.svg
+          config_timezone: Asia/Kolkata
+          config_display: large
+          config_padding: 8
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
