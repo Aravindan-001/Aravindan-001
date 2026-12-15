@@ -1,376 +1,475 @@
 
 # ARAVINDAN S
 
-### Cloud & DevOps · Data Engineering · Backend Systems · Agentic AI
+### CLOUD ENGINEERING | DATA ENGINEERING | BACKEND SYSTEMS | AGENTIC AI
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+Reliable+Backend+Systems;Engineering+Cloud-Ready+Applications;Exploring+Data+Pipelines+%26+Automation;Building+Practical+AI+Agent+Workflows)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Engineering+Reliable+Backend+Systems;Exploring+Cloud+%26+Infrastructure;Building+Data-Driven+Applications;Learning+Agentic+AI+Systems;Solving+Problems+One+Commit+at+a+Time)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aravindan--001-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aravindan-001)
-[![LeetCode](https://img.shields.io/badge/LeetCode-N9QOCkH6hI-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
-[![Nexora Labs](https://img.shields.io/badge/Nexora_Labs-Product_Engineering-0F766E?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nexoralabs_tech/)
-[![Contact](https://img.shields.io/badge/Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917339559072)
-
----
-
-# 01 / ENGINEERING PROFILE
-
-### Building beyond the interface.
-
-I'm an Information Technology engineering student interested in building **reliable software systems that connect applications, data, infrastructure, and intelligent automation.**
-
-My engineering focus is on backend development, cloud infrastructure, DevOps workflows, database systems, and AI-powered applications.
-
-I enjoy taking projects beyond the UI — designing APIs, structuring data, implementing access controls, testing workflows, and preparing applications for deployment.
-
-| Engineering Domain | Focus |
-|---|---|
-| ☁️ Cloud & DevOps | Deployment workflows, containers, infrastructure |
-| 🗄️ Data Engineering | SQL, data modeling, database integration |
-| ⚙️ Backend Engineering | APIs, authentication, business logic |
-| 🤖 AI & Agent Engineering | LLM integrations, RAG, tool calling |
-| 🧪 Engineering Quality | Security, testing, maintainable architecture |
-
-> **ENGINEERING PHILOSOPHY**
->
-> Build it. Test it. Secure it. Deploy it. Improve it.
+[![GitHub](https://img.shields.io/badge/GITHUB-Aravindan--001-161B22?style=for-the-badge&logo=github)](https://github.com/Aravindan-001)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-N9QOCkH6hI-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
+[![Nexora](https://img.shields.io/badge/NEXORA_LABS-0F766E?style=for-the-badge&logo=instagram)](https://www.instagram.com/nexoralabs_tech/)
+[![Contact](https://img.shields.io/badge/CONTACT-25D366?style=for-the-badge&logo=whatsapp)](https://wa.me/917339559072)
 
 ---
 
-# 02 / LIVE DEVELOPER ANALYTICS
+# ◈ 01 — DEVELOPER DASHBOARD
 
-### GitHub Statistics
+> Building software systems that connect applications, infrastructure, data, and intelligent automation.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aravindan-001&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
+| ENGINEERING FOCUS | CURRENT DIRECTION |
+|:---|:---|
+| ☁️ CLOUD ENGINEERING | AWS · Docker · Linux · Infrastructure |
+| 🗄️ DATA ENGINEERING | SQL · Database Systems · Data Workflows |
+| ⚙️ BACKEND ENGINEERING | APIs · Authentication · System Architecture |
+| 🤖 AGENTIC AI | LLMs · RAG · MCP · Agent Workflows |
+| 🧠 PROBLEM SOLVING | DSA · SQL · Complexity Analysis |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindan-001&layout=compact&hide_border=true&theme=transparent&langs_count=10)
+### Engineering Identity
 
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=Aravindan-001&theme=github-compact&hide_border=true)
+![Cloud](https://img.shields.io/badge/CLOUD-ENGINEERING-0EA5E9?style=flat-square)
+![Backend](https://img.shields.io/badge/BACKEND-SYSTEMS-2563EB?style=flat-square)
+![Data](https://img.shields.io/badge/DATA-ENGINEERING-0891B2?style=flat-square)
+![AI](https://img.shields.io/badge/AGENTIC-AI-16A34A?style=flat-square)
+![DSA](https://img.shields.io/badge/DSA-PROBLEM_SOLVING-9333EA?style=flat-square)
 
-### LeetCode Statistics
+**PHILOSOPHY**
+
+`DESIGN → BUILD → TEST → SECURE → DEPLOY → IMPROVE`
+
+---
+
+# ◈ 02 — LIVE ENGINEERING ANALYTICS
+
+## GitHub Performance
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aravindan-001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindan-001&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Aravindan-001&theme=tokyonight&hide_border=true)
+
+## Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aravindan-001&theme=tokyo-night&hide_border=true&area=true)
+
+## LeetCode Performance
 
 [![LeetCode Stats](https://leetcode-stats.tashif.codes/N9QOCkH6hI/stats/svg?theme=dark)](https://leetcode.com/u/N9QOCkH6hI/)
 
-[![LeetCode Profile](https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
+[![LeetCode Profile](https://img.shields.io/badge/OPEN_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
 
-> Statistics are retrieved through external services. Values may be cached or temporarily unavailable. No unverified numbers are hardcoded.
+> GitHub and LeetCode cards use external statistics providers. Values can be cached or unavailable. No manually fabricated solved counts, streaks, ratings or percentages are included.
 
 ---
 
-# 03 / LEARNING JOURNEY
+# ◈ 03 — LEARNING & PROBLEM-SOLVING JOURNEY
 
-### Recently Completed & Practiced
+## Recently Learned & Practiced
 
-| Area | Learning Progress |
-|---|---|
+| CATEGORY | LEARNING / ACHIEVEMENT |
+|:---|:---|
 | DSA | Two Sum — Accepted |
-| Arrays | Array traversal and problem-solving |
-| Hash Maps | Dictionary lookup and complement technique |
-| Complexity | Time and space complexity analysis |
+| Arrays | Traversal and problem-solving |
+| Hash Maps | Dictionary lookup |
+| Algorithms | Complement technique |
+| Complexity | Time and space complexity |
 | SQL | Filtering, joins and relational queries |
 | OpenAI | Responses API and Agents SDK Basics — completed module and skill check |
 | Graph Databases | Neo4j Certified Professional |
 | Agentic AI | Oracle Agentic AI Foundations |
 | Cloud | AWS Skill Builder fundamentals |
-| Developer Workflow | GitHub, LeetHub V2, repository-based solution tracking |
+| Developer Tools | GitHub and LeetHub V2 |
 
-### DSA Problem-Solving Workflow
+## DSA Problem-Solving Workflow
 
 ```mermaid
 flowchart TD
-    A["Understand Problem"] --> B["Identify Pattern"]
-    B --> C["Choose Data Structure"]
-    C --> D["Implement Solution"]
-    D --> E["Analyze Complexity"]
-    E --> F["Submit & Verify"]
-    F --> G["Document in GitHub"]
+    A["UNDERSTAND THE PROBLEM"] --> B["IDENTIFY THE PATTERN"]
+    B --> C["SELECT DATA STRUCTURE"]
+    C --> D["IMPLEMENT SOLUTION"]
+    D --> E["ANALYZE COMPLEXITY"]
+    E --> F["SUBMIT & VERIFY"]
+    F --> G["TRACK IN GITHUB"]
+
+    style A fill:#172554,stroke:#38BDF8,color:#fff
+    style B fill:#172554,stroke:#38BDF8,color:#fff
+    style C fill:#172554,stroke:#38BDF8,color:#fff
+    style D fill:#172554,stroke:#38BDF8,color:#fff
+    style E fill:#164E63,stroke:#22D3EE,color:#fff
+    style F fill:#164E63,stroke:#22D3EE,color:#fff
+    style G fill:#14532D,stroke:#4ADE80,color:#fff
 ```
 
-### Current Learning Roadmap
+## Engineering Learning Roadmap
 
 ```mermaid
 flowchart LR
-    A["DSA"] --> B["System Design"]
-    B --> C["Backend Systems"]
-    C --> D["Cloud Engineering"]
-    D --> E["Agentic AI"]
-    E --> F["Scalable Systems"]
+    A["DSA"] --> B["SYSTEM DESIGN"]
+    B --> C["BACKEND"]
+    C --> D["CLOUD"]
+    D --> E["DATA ENGINEERING"]
+    E --> F["AGENTIC AI"]
+
+    style A fill:#172554,color:#fff,stroke:#60A5FA
+    style B fill:#172554,color:#fff,stroke:#60A5FA
+    style C fill:#164E63,color:#fff,stroke:#22D3EE
+    style D fill:#164E63,color:#fff,stroke:#22D3EE
+    style E fill:#14532D,color:#fff,stroke:#4ADE80
+    style F fill:#14532D,color:#fff,stroke:#4ADE80
 ```
 
-### Learning Principles
+**Learning Philosophy**
 
-- Understand concepts before memorizing solutions.
-- Analyze time and space complexity.
-- Practice problem-solving consistently.
-- Build projects to apply engineering concepts.
-- Document progress through GitHub repositories.
-- Focus on practical implementation and system design.
+- Understand concepts instead of memorizing implementations.
+- Practice DSA and analyze complexity.
+- Connect theoretical concepts with practical projects.
+- Maintain a consistent GitHub learning history.
+- Improve system design and engineering fundamentals.
 
 ---
 
-# 04 / TECHNOLOGY ECOSYSTEM
+# ◈ 04 — TECHNOLOGY ECOSYSTEM
 
-### Programming Languages
+## 01. Programming Languages
 
 ![Languages](https://skillicons.dev/icons?i=python,js,ts,c,php,dart)
 
-### Backend & Application Development
+## 02. Backend & Application Engineering
 
 ![Frameworks](https://skillicons.dev/icons?i=fastapi,nodejs,laravel,nextjs,react,flutter)
 
-### Databases & Backend Platforms
+## 03. Database & Storage Systems
 
 ![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase)
 
-### Cloud, DevOps & Version Control
+## 04. Cloud & DevOps
 
-![Cloud](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github)
+![Infrastructure](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github)
 
-### Web Platforms & UI Workflows
+## 05. Web & Interface Technologies
 
-![Web Technologies](https://skillicons.dev/icons?i=tailwind,vercel,cloudflare,figma)
+![Web](https://skillicons.dev/icons?i=tailwind,vercel,cloudflare,figma)
 
-### Technology Map
+## Technology Matrix
 
-| Domain | Technologies |
-|---|---|
-| Cloud & Infrastructure | AWS, S3, Docker, Nginx, Linux |
-| Data & Storage | PostgreSQL, MySQL, MongoDB, Redis, Neo4j, pgvector |
-| Backend & APIs | FastAPI, Node.js, Laravel, REST APIs |
-| AI & Agents | OpenAI APIs, Gemini, Claude, LangChain, LangGraph, MCP, RAG |
+| DOMAIN | TECHNOLOGIES |
+|:---|:---|
+| Cloud | AWS, S3, Docker, Nginx, Linux |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis, Neo4j |
+| Backend | FastAPI, Node.js, Laravel, REST APIs |
+| Frontend | Next.js, React, SvelteKit, Tailwind CSS |
+| Mobile | Flutter, Dart |
+| AI | OpenAI APIs, Gemini, Claude, LangChain, LangGraph, MCP, RAG |
 | Automation | n8n, Zapier, Google Apps Script |
-| Testing & Quality | pytest, Flutter testing, Playwright |
+| Testing | pytest, Playwright, Flutter Testing |
 | Analytics | Power BI, SQL |
 
 ---
 
-# 05 / SELECTED ENGINEERING PROJECTS
+# ◈ 05 — PROJECT PORTFOLIO
 
-## 01 — NORA
+## 06 Selected Engineering Projects
 
-**AI Agency Operations & Knowledge Platform**
+### 01 / NORA
+
+**AI AGENCY OPERATIONS & KNOWLEDGE PLATFORM**
 
 A platform concept combining agency operations, structured business data, and AI-assisted knowledge workflows.
 
-**Architecture & Engineering Highlights**
+**Architecture**
 
-- Backend architecture organized around Router → Service → Repository layers.
-- PostgreSQL data model with pgvector for vector-based retrieval workflows.
-- LangGraph-based orchestration concepts for RAG, tool execution, and general assistant flows.
-- SvelteKit and Svelte 5 application interface.
+```text
+APPLICATION
+    |
+    v
+ROUTER LAYER
+    |
+    v
+SERVICE LAYER
+    |
+    v
+REPOSITORY LAYER
+    |
+    v
+POSTGRESQL + PGVECTOR
+    |
+    v
+RAG / LANGGRAPH WORKFLOWS
+```
+
+**Engineering Highlights**
+
+- Router → Service → Repository architecture.
+- PostgreSQL and pgvector for vector retrieval workflows.
+- LangGraph-based orchestration concepts.
+- RAG, tool execution and assistant workflows.
+- SvelteKit and Svelte 5 interface.
 - pytest-based backend verification.
 
 `FastAPI` `PostgreSQL` `pgvector` `LangGraph` `SvelteKit`
 
 ---
 
-## 02 — PICK YOUR PHOTOGRAPHER (PYP)
+### 02 / PICK YOUR PHOTOGRAPHER
 
-**Photographer Booking Marketplace**
+**PHOTOGRAPHER BOOKING MARKETPLACE**
 
-A Flutter marketplace designed around customer requests, photographer acceptance, booking confirmation, and controlled communication.
+A Flutter marketplace designed around customer requests, photographer acceptance, booking confirmation and controlled communication.
 
-**Architecture & Engineering Highlights**
+**Engineering Highlights**
 
-- Flutter application integrated with Supabase-backed workflows.
-- Booking and payment-state handling designed around explicit status transitions.
-- Role-based access and protected administrative operations.
-- Portfolio storage policies and photographer publication controls.
-- Invoice PDF generation and booking-related regression tests.
-- Chat and contact access designed around booking confirmation rules.
+- Flutter mobile application.
+- Supabase-backed workflows.
+- Booking and payment-state management.
+- Role-based access and protected administration.
+- Portfolio storage policies.
+- Invoice PDF generation.
+- Booking regression testing.
+- Controlled chat and contact access.
+
+**Technology Stack**
 
 `Flutter` `Dart` `Supabase` `PostgreSQL` `Firebase`
 
-**Repository:** [PYP-NEXORA-CLIENT](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
 
 ---
 
-## 03 — SVARAA JEWELS
+### 03 / SVARAA JEWELS
 
-**Database-Driven Web Application**
+**DATABASE-DRIVEN WEB APPLICATION**
 
-A web application project emphasizing backend functionality, operational configuration, and deployment-oriented development.
+A web application project emphasizing backend functionality, operational configuration and deployment-oriented development.
 
-**Architecture & Engineering Highlights**
+**Engineering Highlights**
 
-- Laravel application structure and server-side business logic.
+- Laravel application architecture.
+- Server-side business logic.
 - MySQL persistence and Redis integration.
 - Docker and Nginx deployment configuration.
-- Security-conscious web configuration, including Content Security Policy considerations.
-- Git-based development and deployment workflow.
+- Content Security Policy considerations.
+- Git-based development workflow.
 
 `Laravel` `PHP` `MySQL` `Redis` `Docker` `Nginx`
 
 ---
 
-## 04 — ARAM INDUSTRIES SALES CRM
+### 04 / ARAM INDUSTRIES SALES CRM
 
-**Customer Relationship Management Interface**
+**CUSTOMER RELATIONSHIP MANAGEMENT**
 
-A CRM interface project focused on lead management workflows, responsive layouts, and repeatable UI verification.
+A CRM interface focused on lead management, responsive layouts and repeatable UI verification.
 
-**Architecture & Engineering Highlights**
+**Engineering Highlights**
 
-- Next.js and React application architecture.
-- Tailwind CSS styling and reusable interface components.
-- Lead-management screens using sample CRM data.
-- Playwright-based browser testing across desktop and smaller viewports.
-- TypeScript, linting, and production-build validation.
+- Next.js and React architecture.
+- Tailwind CSS and reusable components.
+- Lead-management screens with sample CRM data.
+- Playwright browser testing.
+- TypeScript and linting.
+- Production-build validation.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Playwright`
 
 ---
 
-## 05 — ICORE ESS
+### 05 / ICORE ESS
 
-**Employee Self-Service Application**
+**EMPLOYEE SELF-SERVICE APPLICATION**
 
 A Flutter application integrating with existing enterprise-style services.
 
-**Architecture & Engineering Highlights**
+**Engineering Highlights**
 
 - Flutter and Dart application development.
 - SOAP/XML service integration.
-- Firebase integration for supported application services.
+- Firebase integration for supported services.
 
 `Flutter` `Dart` `SOAP/XML` `Firebase`
 
-**Repository:** [icore-ess](https://github.com/Aravindan-001/icore-ess)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/Aravindan-001/icore-ess)
 
 ---
 
-## 06 — PERCEPTIONIQ
+### 06 / PERCEPTIONIQ
 
-**AI-Focused Hackathon Project**
+**AI-FOCUSED HACKATHON PROJECT**
 
-A collaborative project involving application development, backend integration, frontend verification, and troubleshooting external data extraction constraints.
+A collaborative project involving application development, backend integration, frontend verification and troubleshooting external data extraction constraints.
 
-`AI Application Development` `Backend Integration` `Testing` `Debugging`
+**Engineering Areas**
+
+- AI application development.
+- Backend integration.
+- Frontend verification.
+- External data extraction troubleshooting.
+- Debugging and collaboration.
+
+`AI` `Backend Integration` `Testing` `Debugging`
 
 ---
 
-# 06 / CLOUD & DEVOPS ENGINEERING
+# ◈ 06 — CLOUD & DEVOPS ENGINEERING
 
-### From Source Code to Deployment
+## Application Delivery Pipeline
 
 ```mermaid
 flowchart LR
-    A["Source Code"] --> B["Git & GitHub"]
-    B --> C["Quality Checks"]
-    C --> D["Build & Package"]
-    D --> E["Deployment"]
-    E --> F["Verification"]
-    F --> G["Iterate & Improve"]
+    A["SOURCE CODE"] --> B["GIT / GITHUB"]
+    B --> C["QUALITY CHECKS"]
+    C --> D["BUILD"]
+    D --> E["CONTAINERIZATION"]
+    E --> F["DEPLOYMENT"]
+    F --> G["VERIFICATION"]
+    G --> H["MONITOR & IMPROVE"]
+
+    style A fill:#172554,color:#fff,stroke:#60A5FA
+    style B fill:#172554,color:#fff,stroke:#60A5FA
+    style C fill:#172554,color:#fff,stroke:#60A5FA
+    style D fill:#164E63,color:#fff,stroke:#22D3EE
+    style E fill:#164E63,color:#fff,stroke:#22D3EE
+    style F fill:#14532D,color:#fff,stroke:#4ADE80
+    style G fill:#14532D,color:#fff,stroke:#4ADE80
+    style H fill:#14532D,color:#fff,stroke:#4ADE80
 ```
 
-### Engineering Workflow
+### Infrastructure Engineering Areas
 
-| Stage | Engineering Focus |
-|---|---|
-| 01. Version Control | Git and GitHub workflows |
-| 02. Configuration | Environment variables |
-| 03. Packaging | Docker |
-| 04. Deployment | Backend and web server configuration |
-| 05. Database | Migrations and schema management |
-| 06. Verification | Automated testing |
-| 07. Security | Access control and storage policies |
-| 08. Infrastructure | Cloud architecture fundamentals |
+| STAGE | FOCUS |
+|:---|:---|
+| Version Control | Git and GitHub |
+| Configuration | Environment variables |
+| Packaging | Docker |
+| Deployment | Backend and web server configuration |
+| Database | Migrations and schema management |
+| Verification | Automated testing |
+| Security | Access control and storage policies |
+| Infrastructure | Cloud architecture fundamentals |
 
 ---
 
-# 07 / DATA ENGINEERING
+# ◈ 07 — DATA ENGINEERING
 
-### Understanding the Data Lifecycle
+## Data Lifecycle Architecture
 
 ```mermaid
 flowchart TD
-    A["Data Sources"] --> B["Ingestion"]
-    B --> C["Validation"]
-    C --> D["Transformation"]
-    D --> E["Database / Warehouse"]
-    E --> F["Analytics & Applications"]
+    A["DATA SOURCES"] --> B["DATA INGESTION"]
+    B --> C["VALIDATION"]
+    C --> D["TRANSFORMATION"]
+    D --> E["DATABASE / WAREHOUSE"]
+    E --> F["ANALYTICS"]
+    F --> G["APPLICATIONS"]
+
+    H["DATA QUALITY"] -.-> C
+    I["LOGGING"] -.-> B
+
+    style A fill:#172554,color:#fff,stroke:#60A5FA
+    style B fill:#172554,color:#fff,stroke:#60A5FA
+    style C fill:#164E63,color:#fff,stroke:#22D3EE
+    style D fill:#164E63,color:#fff,stroke:#22D3EE
+    style E fill:#164E63,color:#fff,stroke:#22D3EE
+    style F fill:#14532D,color:#fff,stroke:#4ADE80
+    style G fill:#14532D,color:#fff,stroke:#4ADE80
 ```
 
-### Core Engineering Areas
+### Data Engineering Focus
 
 - SQL querying and relational data modeling.
-- Database design, constraints, and migrations.
-- Data validation and consistent application states.
-- API-based data ingestion and integration.
-- Data quality, logging, and error handling.
-- Cloud data services and pipeline architecture fundamentals.
-- Analytics and reporting with Power BI.
+- Database design and migrations.
+- Data validation and consistency.
+- API-based data ingestion.
+- Data quality and error handling.
+- Cloud data services.
+- Data pipeline architecture fundamentals.
+- Power BI and analytics.
 
 ---
 
-# 08 / AGENTIC AI & AUTOMATION
+# ◈ 08 — AGENTIC AI & AUTOMATION
 
-### Connecting Models, Tools & Data
+## Intelligent Application Architecture
 
 ```mermaid
 flowchart TD
-    A["User / Application"] --> B["LLM Integration"]
-    B --> C["Agent Orchestration"]
-    C --> D["Tool Execution"]
-    C --> E["RAG / Retrieval"]
-    D --> F["External Systems & APIs"]
-    E --> G["Knowledge Sources"]
-    F --> H["Controlled Output"]
-    G --> H
+    A["USER / APPLICATION"] --> B["LLM"]
+    B --> C["AGENT ORCHESTRATION"]
+
+    C --> D["TOOL EXECUTION"]
+    C --> E["RAG / RETRIEVAL"]
+
+    D --> F["EXTERNAL APIS"]
+    D --> G["BUSINESS SYSTEMS"]
+
+    E --> H["KNOWLEDGE BASE"]
+    E --> I["DATABASE"]
+
+    F --> J["CONTROLLED OUTPUT"]
+    G --> J
+    H --> J
+    I --> J
+
+    style A fill:#172554,color:#fff,stroke:#60A5FA
+    style B fill:#172554,color:#fff,stroke:#60A5FA
+    style C fill:#164E63,color:#fff,stroke:#22D3EE
+    style D fill:#164E63,color:#fff,stroke:#22D3EE
+    style E fill:#164E63,color:#fff,stroke:#22D3EE
+    style J fill:#14532D,color:#fff,stroke:#4ADE80
 ```
 
-### Engineering Areas
+### Exploration Areas
 
-| Domain | Focus |
-|---|---|
-| LLM Integration | Connecting model APIs to application workflows |
-| RAG | Retrieving relevant information |
+| AREA | ENGINEERING FOCUS |
+|:---|:---|
+| LLM Integration | Connecting model APIs with applications |
+| RAG | Knowledge retrieval |
 | Agent Orchestration | LangGraph and multi-step workflows |
-| MCP | Connecting AI applications with external tools |
+| MCP | Connecting AI applications to external tools |
 | Automation | API-driven business workflows |
 
-**Engineering Objective:** Practical integration with useful outputs, controlled access, observable behavior, and predictable failure handling.
+**Objective:** Practical AI systems with controlled access, observable behavior, predictable failure handling and useful outputs.
 
 ---
 
-# 09 / CERTIFICATIONS & CONTINUOUS LEARNING
+# ◈ 09 — CERTIFICATIONS & LEARNING
 
-![Neo4j](https://img.shields.io/badge/Neo4j-Certified_Professional-018BFF?style=for-the-badge&logo=neo4j)
+### Professional Credentials
 
-![Oracle](https://img.shields.io/badge/Oracle-Agentic_AI_Foundations-DC382D?style=for-the-badge&logo=oracle)
+[![Neo4j](https://img.shields.io/badge/NEO4J-CERTIFIED_PROFESSIONAL-018BFF?style=for-the-badge&logo=neo4j)](https://neo4j.com/)
 
-![AWS](https://img.shields.io/badge/AWS-Skill_Builder-FF9900?style=for-the-badge&logo=amazonaws)
+[![Oracle](https://img.shields.io/badge/ORACLE-AGENTIC_AI_FOUNDATIONS-DC382D?style=for-the-badge&logo=oracle)](https://www.oracle.com/)
 
-### Credentials & Learning Paths
+[![AWS](https://img.shields.io/badge/AWS-SKILL_BUILDER-FF9900?style=for-the-badge&logo=amazonaws)](https://skillbuilder.aws/)
 
-| Credential | Focus |
-|---|---|
-| Neo4j Certified Professional | Graph databases and graph technology |
-| Oracle Agentic AI Foundations — 2026 | Agentic AI fundamentals |
-| AWS Skill Builder | Cloud fundamentals and core service concepts |
-| OpenAI Responses API and Agents SDK Basics | Completed module and skill check |
+[![OpenAI](https://img.shields.io/badge/OPENAI-RESPONSES_API_&_AGENTS_SDK-412991?style=for-the-badge&logo=openai)](https://openai.com/)
 
-I use these learning paths to strengthen my understanding of cloud architecture, graph databases, AI application development, and modern infrastructure.
-
----
-
-# 10 / ENGINEERING PRINCIPLES
-
-| Principle | How I Apply It |
-|---|---|
-| Maintainability | Clear separation of concerns and readable code |
-| Security | Least privilege, role checks, and controlled access to data |
-| Reliability | Explicit state transitions, validation, and error handling |
-| Verification | Tests, static analysis, and build checks |
-| Deployment Readiness | Environment configuration and repeatable workflows |
-| Continuous Improvement | Documenting decisions and improving based on test results |
+| CREDENTIAL | AREA |
+|:---|:---|
+| Neo4j Certified Professional | Graph Databases |
+| Oracle Agentic AI Foundations — 2026 | Agentic AI |
+| AWS Skill Builder | Cloud Fundamentals |
+| OpenAI Responses API and Agents SDK Basics | Completed learning module and skill check |
 
 ---
 
-# 11 / BEYOND THE CODE
+# ◈ 10 — ENGINEERING PRINCIPLES
+
+| PRINCIPLE | IMPLEMENTATION |
+|:---|:---|
+| Maintainability | Separation of concerns |
+| Security | Least privilege and access control |
+| Reliability | Validation and error handling |
+| Verification | Testing and static analysis |
+| Deployment Readiness | Environment configuration |
+| Continuous Improvement | Documentation and iteration |
+
+---
+
+# ◈ 11 — BEYOND THE CODE
 
 ## NEXORA LABS
 
-**Building Scalable Digital Products**
+### Building Scalable Digital Products
 
 I contribute to **Nexora Labs**, a student-led product engineering studio working across:
 
@@ -380,20 +479,17 @@ I contribute to **Nexora Labs**, a student-led product engineering studio workin
 - AI and automation
 - Digital product development
 
-I also participate in college technical activities, project development, and collaborative engineering initiatives.
+[![Instagram](https://img.shields.io/badge/EXPLORE_NEXORA_LABS-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nexoralabs_tech/)
 
-[![Explore Nexora Labs](https://img.shields.io/badge/Explore_Nexora_Labs-111827?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nexoralabs_tech/)
-
-[![Project Enquiries](https://img.shields.io/badge/Project_Enquiries-0F766E?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917339559072)
+[![Contact](https://img.shields.io/badge/PROJECT_ENQUIRIES-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/917339559072)
 
 ---
 
-<p align="center">
+# BUILD THOUGHTFULLY. SHIP RELIABLY. KEEP IMPROVING.
 
-### BUILD THOUGHTFULLY. SHIP RELIABLY. KEEP IMPROVING.
-
-**CLOUD · DATA · BACKEND · AGENTIC AI**
+### CLOUD · DATA · BACKEND · AGENTIC AI
 
 *Engineering systems. Learning continuously. Building with purpose.*
 
-</p>
+[![GitHub](https://img.shields.io/badge/CONNECT_ON_GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/Aravindan-001)
+[![LeetCode](https://img.shields.io/badge/PRACTICE_ON_LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
