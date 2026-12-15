@@ -1,429 +1,369 @@
 
-<!--
-  ARAVINDAN SINGARAM
-  GitHub Profile README
-  Repository name: Aravindan-001
--->
+<!-- ===================================================== -->
+<!--                 ARAVINDAN SINGARAM                    -->
+<!--              GITHUB PROFILE DASHBOARD                 -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0B1628&height=240&section=header&text=ARAVINDAN%20SINGARAM&fontSize=42&fontColor=E6F7FF&fontAlignY=40&desc=ENGINEERING%20THE%20SYSTEMS%20BEHIND%20THE%20SOFTWARE&descSize=13&descColor=38BDF8&descAlignY=60)
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:07111F,50:0B2742,100:087E8B&text=ARAVINDAN%20SINGARAM&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=Cloud%20%7C%20Agentic%20AI%20%7C%20Software%20Engineering&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
 
-### `CLOUD ENGINEERING` · `AGENTIC AI` · `SYSTEM DESIGN` · `DATA ENGINEERING`
+### Engineering systems. Exploring intelligence. Building for scale.
 
-*Building software. Understanding systems. Exploring what comes next.*
+<p>
+  <a href="https://github.com/Aravindan-001">
+    <img src="https://img.shields.io/badge/GitHub-Aravindan--001-111827?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/aravindansingaram/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/N9QOCkH6hI/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://www.instagram.com/nexoralabs_tech/">
+    <img src="https://img.shields.io/badge/Nexora_Labs-Visit-0F766E?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=flat-square&logo=github)](https://github.com/Aravindan-001)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aravindansingaram/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
-[![Nexora](https://img.shields.io/badge/Nexora_Labs-Explore-84CC16?style=flat-square&logo=instagram&logoColor=black)](https://www.instagram.com/nexoralabs_tech/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Aravindan-001&style=flat-square&color=0E7490&label=PROFILE+VIEWS)
+<img src="https://komarev.com/ghpvc/?username=Aravindan-001&label=PROFILE%20VIEWS&color=0E7490&style=flat-square" />
 
 </div>
 
 ---
 
-# 01 / WHO AM I?
+## `whoami` — About Me
 
 ```yaml
 name: Aravindan Singaram
-education: B.Tech - Information Technology
-role: Student Developer & Systems Explorer
+education: B.Tech Information Technology
+role: Student Developer | Engineering Enthusiast
 
-primary_interests:
+primary_focus:
   - Cloud Engineering
   - Agentic AI Systems
+  - Backend Architecture
   - System Design
+
+exploring:
   - Data Engineering
+  - Distributed Systems
+  - Retrieval-Augmented Generation
+  - Model Context Protocol
+  - DevOps & Infrastructure
 
-engineering_foundations:
-  - Backend Development
-  - API Design
-  - Database Systems
-  - Data Structures & Algorithms
+supporting_skills:
+  - Full Stack Development
+  - Mobile Application Development
+  - UI/UX Design
+  - Automation Engineering
 
-currently_exploring:
-  - Cloud Infrastructure
-  - AI Agent Orchestration
-  - Scalable Backend Architecture
-  - Data Pipelines
+currently:
+  - Strengthening DSA fundamentals
+  - Learning scalable backend architecture
+  - Exploring AI agents and tool orchestration
+  - Building practical software projects
 ```
 
-I am an Information Technology student interested in understanding how modern software systems are architected, deployed and scaled.
+I am an Information Technology student interested in understanding how reliable software systems are designed, developed, deployed, and scaled.
 
-I enjoy working across the engineering lifecycle — from designing APIs and database structures to exploring cloud infrastructure, intelligent agents and automation.
+My primary direction is **Cloud Engineering and Agentic AI Systems**, supported by backend development, data engineering, system design, and problem-solving.
 
-**My engineering philosophy:** Learn the fundamentals, understand the architecture, build the system, test the implementation.
-
----
-
-# 02 / ENGINEERING CONTROL ROOM
-
-| ENGINEERING DOMAIN | FOCUS AREAS |
-|:---|:---|
-| ☁️ Cloud & Infrastructure | AWS · Linux · Docker · Nginx |
-| 🤖 Agentic AI | LLMs · RAG · LangGraph · MCP |
-| 🏗️ Backend Systems | FastAPI · Node.js · Laravel · APIs |
-| 🗄️ Data Platforms | PostgreSQL · Redis · MySQL · Neo4j |
-| 📱 Application Engineering | Flutter · Next.js · React |
-| 🧠 Problem Solving | DSA · SQL · Algorithms |
+I use web and mobile development as practical ways to understand software architecture and engineering fundamentals.
 
 ---
 
-# 03 / GITHUB ACTIVITY
+## `dashboard` — GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aravindan-001&show_icons=true&hide_border=true&bg_color=0B1628&title_color=38BDF8&icon_color=22D3EE&text_color=DCEAF5&rank_icon=github&include_all_commits=true)
+### GitHub Overview
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindan-001&layout=compact&hide_border=true&bg_color=0B1628&title_color=38BDF8&text_color=DCEAF5&langs_count=8)
+<img src="https://github-readme-stats.vercel.app/api?username=Aravindan-001&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github&include_all_commits=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindan-001&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&langs_count=10" width="49%" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Aravindan-001&theme=transparent&hide_border=true&background=0B1628&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=DCEAF5&dates=94A3B8)
+### Contribution Streak
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Aravindan-001&bg_color=0B1628&color=DCEAF5&line=22D3EE&point=38BDF8&area=true&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=Aravindan-001&theme=transparent&hide_border=true&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" width="80%" />
+
+### Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aravindan-001&bg_color=0D1117&color=CBD5E1&line=22D3EE&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
+### GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=Aravindan-001&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" />
 
 </div>
 
 ---
 
-# 04 / PROBLEM SOLVING LAB
+## `contributions` — Contribution Calendar
 
 <div align="center">
 
-### LEETCODE
+### Contribution Graph
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Fira%20Code&ext=heatmap)
+<img src="https://ghchart.rshah.org/22D3EE/Aravindan-001" width="100%" />
 
-[![Open LeetCode](https://img.shields.io/badge/OPEN_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
+### Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Aravindan-001/Aravindan-001/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
-**My approach to problem solving**
-
-```text
-Understand the Problem
-        |
-        v
-Identify Constraints
-        |
-        v
-Develop Brute Force
-        |
-        v
-Optimize the Approach
-        |
-        v
-Analyze Time & Space
-        |
-        v
-Implement and Test
-```
-
-Current practice areas:
-
-- Arrays and Strings
-- Hash Maps and Dictionary Lookups
-- SQL Queries and Relational Data
-- Algorithmic Thinking
-- Time and Space Complexity
-
-I use LeetHub V2 to connect accepted LeetCode solutions with my GitHub contribution workflow.
-
 ---
 
-# 05 / TECHNOLOGY ECOSYSTEM
+## `leetcode` — Problem Solving
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+<a href="https://leetcode.com/u/N9QOCkH6hI/">
+  <img src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Baloo&ext=heatmap" width="85%" />
+</a>
 
-![Languages](https://skillicons.dev/icons?i=python,js,ts,c,php,dart&theme=dark)
-
-### BACKEND & APPLICATION DEVELOPMENT
-
-![Frameworks](https://skillicons.dev/icons?i=fastapi,nodejs,laravel,nextjs,react,flutter,svelte&theme=dark)
-
-### DATABASES & STORAGE
-
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase&theme=dark)
-
-### CLOUD & INFRASTRUCTURE
-
-![Cloud](https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github,vercel,cloudflare&theme=dark)
-
-### DESIGN & DEVELOPMENT TOOLS
-
-![Tools](https://skillicons.dev/icons?i=figma,vscode,postman,githubactions&theme=dark)
+**Practising:** Data Structures · Algorithms · SQL · Problem Solving
 
 </div>
 
-**Additional technologies**
+---
 
-`OpenAI APIs` · `Gemini` · `Claude` · `LangChain` · `LangGraph` · `MCP` · `RAG` · `n8n` · `Zapier` · `Power BI` · `Playwright` · `pytest`
+## `metrics` — Detailed Developer Report
+
+<div align="center">
+
+### Developer Metrics
+
+<img src="https://raw.githubusercontent.com/Aravindan-001/Aravindan-001/main/metrics.svg" width="100%" />
+
+</div>
 
 ---
 
-# 06 / SELECTED ENGINEERING WORK
+## `tech_stack` — Technologies & Tools
 
-Projects that reflect my exploration across application development, backend engineering, AI and system integration.
+### Languages
 
-## 01 — NORA
+<p>
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,c,php,dart&theme=dark" />
+</p>
 
-**AI Agency Operations & Knowledge Platform**
+### Backend & Frameworks
 
-An AI-oriented platform exploring agent workflows, knowledge retrieval and structured backend architecture.
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel,nextjs,react,flutter,svelte&theme=dark" />
+</p>
 
-| Layer | Technology |
-|:---|:---|
-| Frontend | SvelteKit · Svelte 5 |
-| Backend | FastAPI |
-| Database | PostgreSQL · pgvector |
-| AI orchestration | LangGraph · RAG |
-| Testing | pytest |
-| Architecture | Router → Service → Repository |
+### Databases & Data
 
-`AGENTIC AI` `VECTOR SEARCH` `BACKEND ARCHITECTURE`
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase,neo4j&theme=dark" />
+</p>
 
----
+### Cloud, DevOps & Infrastructure
 
-## 02 — PYP / Pick Your Photographer
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,github,git,cloudflare,vercel&theme=dark" />
+</p>
 
-**Photography Booking & Management Application**
+### AI, Automation & Design
 
-A Flutter application focused on photographer discovery, booking workflows and application management.
+<p>
+  <img src="https://skillicons.dev/icons?i=openai,figma,postman,notion&theme=dark" />
+</p>
 
-- Flutter and Dart
-- Supabase and PostgreSQL
-- Firebase integration
-- Role-based access and protected admin workflows
-- Portfolio storage and invoice PDF generation
-- Booking and payment-state handling
-- Regression testing
-
-[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github)](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
-
-`MOBILE ENGINEERING` `DATABASE DESIGN` `APPLICATION WORKFLOWS`
+**Also exploring:** LangChain · LangGraph · MCP · RAG · pgvector · n8n · Zapier · Google Apps Script · Power BI · Playwright · pytest
 
 ---
 
-## 03 — Svaraa Jewels
+## `featured_projects` — Selected Engineering Work
 
-**E-commerce Platform**
+### 01. NORA — AI Agency Operations & Knowledge Platform
 
-A Laravel-based commerce application with backend and deployment considerations.
+**Focus:** Agentic AI · RAG · Backend Architecture
 
-- Laravel and PHP
-- MySQL and Redis
-- Docker and Nginx
-- Payment integration workflows
-- Content Security Policy considerations
-- Deployment workflow
+- AI-assisted knowledge and agency operations platform.
+- LangGraph-based retrieval and tool execution workflows.
+- PostgreSQL with pgvector for vector search.
+- FastAPI backend with Router → Service → Repository structure.
+- SvelteKit / Svelte 5 frontend.
+- pytest-based backend testing.
 
-`E-COMMERCE` `BACKEND SYSTEMS` `INFRASTRUCTURE`
+**Stack:** `Python` `FastAPI` `LangGraph` `PostgreSQL` `pgvector` `SvelteKit`
+
+### 02. PYP — Pick Your Photographer
+
+**Focus:** Mobile Engineering · Backend Integration
+
+- Photographer discovery and booking application.
+- Flutter and Dart application architecture.
+- Supabase and PostgreSQL backend.
+- Role-based access and protected admin workflows.
+- Portfolio storage, invoice PDF generation, and booking/payment-state handling.
+- Regression testing for core workflows.
+
+**Stack:** `Flutter` `Dart` `Supabase` `PostgreSQL` `Firebase`
+
+[View Repository](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
+
+### 03. Svaraa Jewels
+
+**Focus:** E-commerce · Backend · Deployment
+
+- Laravel-based e-commerce application.
+- MySQL data management and Redis integration.
+- Docker and Nginx deployment workflow.
+- Content Security Policy considerations.
+
+**Stack:** `Laravel` `PHP` `MySQL` `Redis` `Docker` `Nginx`
+
+### 04. Aram Industries — Sales CRM
+
+**Focus:** CRM · Frontend Engineering · Testing
+
+- Sales and lead-management interface.
+- Responsive dashboard and CRM workflows.
+- Sample CRM data for interface validation.
+- Playwright-based responsive testing.
+- Lint and production build verification.
+
+**Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Playwright`
+
+### 05. iCore ESS
+
+**Focus:** Mobile Application · Enterprise Integration
+
+- Flutter-based employee self-service application.
+- SOAP/XML integration exploration.
+- Firebase integration.
+
+**Stack:** `Flutter` `Dart` `SOAP` `XML` `Firebase`
+
+[View Repository](https://github.com/Aravindan-001/icore-ess)
+
+### 06. PerceptionIQ
+
+**Focus:** AI Hackathon · Integration Engineering
+
+- AI-focused hackathon project.
+- Backend integration and frontend verification.
+- External data extraction troubleshooting.
+- Debugging and integration validation.
 
 ---
 
-## 04 — Aram Industries Sales CRM
+## `architecture` — Engineering Concepts
 
-**Sales Management Interface**
-
-A CRM-oriented application focused on lead management and responsive user workflows.
-
-- Next.js and React
-- TypeScript and Tailwind CSS
-- Playwright testing
-- Sample CRM data
-- Lint and build verification
-
-`CRM` `FRONTEND ENGINEERING` `TEST AUTOMATION`
-
----
-
-## 05 — iCore ESS
-
-**Employee Self-Service Application**
-
-An enterprise-oriented Flutter application exploring external system integration.
-
-- Flutter and Dart
-- SOAP / XML integration
-- Firebase
-
-[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github)](https://github.com/Aravindan-001/icore-ess)
-
-`ENTERPRISE APPLICATIONS` `INTEGRATION`
-
----
-
-## 06 — PerceptionIQ
-
-**AI Hackathon Project**
-
-Worked on application integration and debugging across frontend and backend components.
-
-- Backend integration
-- Frontend verification
-- External data extraction troubleshooting
-- Debugging and integration workflows
-
-`HACKATHON` `AI INTEGRATION` `DEBUGGING`
-
----
-
-# 07 / ARCHITECTURE PLAYGROUND
-
-### A. Backend System Architecture
+### Backend Architecture
 
 ```mermaid
 flowchart TD
-    A[Client Application] --> B[API Gateway / Backend]
-    B --> C[Authentication]
-    B --> D[Business Logic]
-    D --> E[Data Access Layer]
-    E --> F[(PostgreSQL)]
-    E --> G[(Redis)]
-    B --> H[External Services]
+    A[Client Application] --> B[API Layer]
+    B --> C[Router]
+    C --> D[Service Layer]
+    D --> E[Repository Layer]
+    E --> F[(Database)]
+    D --> G[External Services]
 ```
 
-### B. Agentic AI Architecture
+### Agentic AI Workflow
 
 ```mermaid
 flowchart TD
-    A[User Input] --> B[Agent Orchestrator]
-    B --> C{Decision}
-    C --> D[Tool Execution]
-    C --> E[Knowledge Retrieval]
-    D --> F[External APIs]
-    E --> G[(Vector Database)]
-    F --> H[Result Processing]
-    G --> H
-    H --> I[Final Response]
+    A[User Request] --> B[Agent]
+    B --> C{Reasoning & Planning}
+    C --> D[Tool Selection]
+    D --> E[Tool Execution]
+    E --> F[Context / Memory]
+    F --> B
+    B --> G[Final Response]
 ```
 
-### C. Cloud Deployment Lifecycle
+### Cloud Deployment Lifecycle
 
 ```mermaid
 flowchart LR
     A[Source Code] --> B[GitHub]
-    B --> C[Build & Test]
-    C --> D[Docker Image]
-    D --> E[Cloud Infrastructure]
-    E --> F[Application Deployment]
-    F --> G[Monitoring]
-```
-
-### D. Data Engineering Lifecycle
-
-```mermaid
-flowchart LR
-    A[Data Sources] --> B[Ingestion]
-    B --> C[Transformation]
-    C --> D[Validation]
-    D --> E[(Database)]
-    E --> F[Analytics]
-    F --> G[Reporting]
+    B --> C[CI / Testing]
+    C --> D[Docker Build]
+    D --> E[Deployment]
+    E --> F[Monitoring]
 ```
 
 ---
 
-# 08 / LEARNING & CREDENTIALS
+## `certifications` — Learning & Credentials
+
+- **Neo4j Certified Professional**
+- **Oracle Agentic AI Foundations — 2026**
+- **OpenAI — Responses API and Agents SDK Basics**
+- **AWS Skill Builder — Cloud Fundamentals**
+
+---
+
+## `learning_path` — What I Am Working Towards
+
+| Area | Current Direction |
+|---|---|
+| DSA | Arrays, Hash Maps, SQL, Complexity |
+| Cloud | AWS, Linux, Docker, Deployment |
+| Agentic AI | Agents SDK, LangGraph, MCP, RAG |
+| Backend | API design, architecture, testing |
+| Data Engineering | SQL, pipelines, databases |
+| System Design | Scalability, reliability, distributed systems |
+
+---
+
+## `engineering_principles`
+
+- Understand the problem before choosing the technology.
+- Prefer maintainable architecture over unnecessary complexity.
+- Build APIs with clear responsibilities.
+- Validate integrations instead of assuming they work.
+- Test important workflows.
+- Learn through implementation, debugging, and iteration.
+- Treat security and reliability as engineering fundamentals.
+
+---
+
+## `nexora_labs` — Building Scalable Digital Products
 
 <div align="center">
 
-[![Neo4j](https://img.shields.io/badge/NEO4J-CERTIFIED%20PROFESSIONAL-018BFF?style=for-the-badge&logo=neo4j)](https://neo4j.com/)
+### NEXORA LABS
 
-[![OpenAI](https://img.shields.io/badge/OPENAI-RESPONSES%20API%20%26%20AGENTS%20SDK-412991?style=for-the-badge&logo=openai)](https://openai.com/)
+**Building Scalable Digital Products**
 
-[![Oracle](https://img.shields.io/badge/ORACLE-AGENTIC%20AI%20FOUNDATIONS-F80000?style=for-the-badge&logo=oracle)](https://www.oracle.com/)
+A student-led product engineering studio exploring web applications, mobile products, automation, and software solutions.
 
-[![AWS](https://img.shields.io/badge/AWS-SKILL%20BUILDER-FF9900?style=for-the-badge&logo=amazonaws)](https://skillbuilder.aws/)
-
-</div>
-
-- Neo4j Certified Professional.
-- OpenAI — Responses API and Agents SDK Basics (80%+ skill check).
-- Oracle — Agentic AI Foundations (2026).
-- AWS Skill Builder — Cloud fundamentals learning.
-
----
-
-# 09 / ENGINEERING ROADMAP
-
-```mermaid
-flowchart TD
-    A[Strong Engineering Fundamentals]
-    A --> B[DSA & Problem Solving]
-    A --> C[Backend Engineering]
-    C --> D[System Design]
-    D --> E[Cloud Infrastructure]
-    C --> F[Data Engineering]
-    E --> G[Scalable Systems]
-    F --> G
-    G --> H[Agentic AI Systems]
-    H --> I[Production-oriented Engineering]
-```
-
-| TRACK | LEARNING DIRECTION |
-|:---|:---|
-| Cloud | AWS · Linux · Docker · Infrastructure |
-| AI | Agents · RAG · LangGraph · MCP |
-| Systems | APIs · Architecture · Scalability |
-| Data | SQL · Data Modeling · Pipelines |
-| Fundamentals | DSA · Algorithms · Complexity |
-
----
-
-# 10 / BUILDING WITH NEXORA LABS
-
-<div align="center">
-
-![Nexora](https://img.shields.io/badge/NEXORA%20LABS-BUILDING%20SCALABLE%20DIGITAL%20PRODUCTS-84CC16?style=for-the-badge&labelColor=0B1628)
-
-### Building Scalable Digital Products
-
-A student-led product engineering studio exploring:
-
-`Web Development` · `Mobile Applications` · `Automation` · `Digital Solutions`
-
-[![Instagram](https://img.shields.io/badge/EXPLORE_NEXORA_LABS-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nexoralabs_tech/)
+<a href="https://www.instagram.com/nexoralabs_tech/">
+  <img src="https://img.shields.io/badge/Instagram-Nexora_Labs-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://wa.me/917339559072">
+  <img src="https://img.shields.io/badge/Contact-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-# 11 / ENGINEERING PRINCIPLES
-
-| PRINCIPLE | WHAT IT MEANS |
-|:---|:---|
-| Fundamentals first | Understand before implementing |
-| Architecture matters | Design systems, not just features |
-| Build and verify | Test assumptions with real implementations |
-| Simplicity wins | Avoid unnecessary complexity |
-| Continuous learning | Improve through consistent practice |
-| Think at scale | Consider reliability and maintainability |
-
----
-
-# 12 / CONNECT
+## `connect` — Let's Connect
 
 <div align="center">
 
-### LET'S CONNECT. LET'S BUILD. LET'S LEARN.
+<a href="https://github.com/Aravindan-001">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/aravindansingaram/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://leetcode.com/u/N9QOCkH6hI/">
+  <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
-Whether it's engineering discussions, collaboration or meaningful projects, feel free to connect.
+<br />
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/Aravindan-001)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aravindansingaram/)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/N9QOCkH6hI/)
-[![Instagram](https://img.shields.io/badge/NEXORA_LABS-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/nexoralabs_tech/)
+*Learning consistently. Building intentionally. Engineering for the future.*
 
-<br/>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0B1628&height=120&section=footer)
-
-**Building today. Understanding tomorrow.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0B2742,100:087E8B&height=110&section=footer" width="100%" />
 
 </div>
