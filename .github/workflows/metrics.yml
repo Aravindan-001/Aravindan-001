@@ -1,3 +1,4 @@
+
 name: Generate Developer Metrics
 
 on:
@@ -20,50 +21,26 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-
-          # --------------------------------------------------
-          # PROFILE
-          # --------------------------------------------------
-
           user: Aravindan-001
+
           template: classic
           filename: metrics.svg
-
           config_timezone: Asia/Kolkata
           config_display: large
 
-          # Main GitHub information
           base: header, activity, community, repositories, metadata
 
-          # --------------------------------------------------
-          # REPOSITORIES
-          # --------------------------------------------------
-
-          repositories: 100
-          repositories_affiliations: owner, collaborator, organization_member
-          repositories_forks: false
-
-          # --------------------------------------------------
-          # LANGUAGES
-          # --------------------------------------------------
-
+          # Programming languages
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
-          plugin_languages_threshold: 0%
 
-          # --------------------------------------------------
-          # ISOMETRIC CONTRIBUTION CALENDAR
-          # --------------------------------------------------
-
+          # Full-year contribution calendar
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # --------------------------------------------------
-          # CODING HABITS
-          # --------------------------------------------------
-
+          # Coding habits
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 30
@@ -72,52 +49,20 @@ jobs:
           plugin_habits_charts_type: graph
           plugin_habits_trim: yes
 
-          # --------------------------------------------------
-          # RECENT ACTIVITY
-          # --------------------------------------------------
-
-          plugin_activity: yes
-          plugin_activity_limit: 10
-          plugin_activity_days: 30
-          plugin_activity_timestamps: yes
-
-          # --------------------------------------------------
-          # COMMIT CALENDAR
-          # --------------------------------------------------
-
+          # Commit history
           plugin_calendar: yes
           plugin_calendar_limit: 1
 
-          # --------------------------------------------------
-          # ACHIEVEMENTS
-          # --------------------------------------------------
-
+          # Achievements
           plugin_achievements: yes
           plugin_achievements_display: compact
           plugin_achievements_limit: 6
 
-          # --------------------------------------------------
-          # LINES OF CODE
-          # --------------------------------------------------
-
+          # Lines of code
           plugin_lines: yes
 
-          # --------------------------------------------------
-          # NOTABLE CONTRIBUTIONS
-          # --------------------------------------------------
-
-          plugin_notable: yes
-          plugin_notable_repositories: 5
-
-          # --------------------------------------------------
-          # FOLLOW-UP / ISSUES / PRs
-          # --------------------------------------------------
-
-          plugin_followup: yes
-
-          # --------------------------------------------------
-          # FEATURED REPOSITORIES
-          # --------------------------------------------------
-
-          plugin_repositories: yes
-          plugin_repositories_pinned: 6
+          # Recent activity
+          plugin_activity: yes
+          plugin_activity_limit: 10
+          plugin_activity_days: 30
+          plugin_activity_timestamps: yes
