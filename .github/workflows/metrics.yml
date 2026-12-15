@@ -29,13 +29,12 @@ jobs:
           config_timezone: Asia/Kolkata
 
           plugin_languages: yes
-          plugin_languages_limit: 10
+          plugin_languages_limit: 8
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
 
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          plugin_achievements: yes
-          plugin_achievements_display: detailed
-          plugin_achievements_threshold: C
+          # Achievements temporarily disabled
+          plugin_achievements: no
