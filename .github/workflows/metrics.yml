@@ -69,3 +69,4 @@ jobs:
           plugin_activity_limit: 10
           plugin_activity_days: 30
           plugin_activity_timestamps: yes
+          
