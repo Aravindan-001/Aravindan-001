@@ -1,29 +1,208 @@
 
-<!-- ====================================================== -->
-<!--                 ARAVINDAN SINGARAM                     -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!--                  ARAVINDAN SINGARAM                       -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-# ARAVINDAN SINGARAM
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:111827,50:164e63,100:0f172a&text=ARAVINDAN%20SINGARAM&fontColor=ffffff&fontSize=42&fontAlignY=45&desc=SOFTWARE%20ENGINEERING%20%7C%20CLOUD%20%7C%20AGENTIC%20AI&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
 
-### SOFTWARE ENGINEERING · CLOUD · AGENTIC AI
+<br/>
 
-**Building systems. Understanding architecture. Solving problems.**
+**Building systems. Exploring technology. Solving problems.**
 
 <br/>
 
 <a href="https://github.com/Aravindan-001">
-  <img src="https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/aravindansingaram">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Aravindan-001&label=PROFILE%20VIEWS&color=0e7490&style=flat-square" />
+
+</div>
+
+---
+
+## 01. ABOUT ME
+
+I'm an Information Technology undergraduate at **NPR College of Engineering and Technology (2024–2028)**.
+
+I enjoy building applications, understanding backend architecture, exploring cloud infrastructure, and strengthening computer science fundamentals.
+
+My engineering interests revolve around:
+
+- Cloud Engineering and Infrastructure
+- Backend Systems and API Architecture
+- Agentic AI and Workflow Automation
+- Data Engineering and Database Systems
+- Data Structures and Algorithms
+- System Design and Scalable Applications
+
+I believe in learning by building, experimenting, debugging, and continuously improving.
+
+---
+
+## 02. ENGINEERING FOCUS
+
+<div align="center">
+
+| ENGINEERING DOMAIN | CURRENT FOCUS |
+|:---|:---|
+| ☁️ Cloud Engineering | AWS, Docker, Linux, Infrastructure |
+| ⚙️ Backend Engineering | APIs, Authentication, Databases |
+| 🤖 Agentic AI | AI Agents, Tool Calling, Automation |
+| 📊 Data Engineering | SQL, Data Modeling, Pipelines |
+| 🧠 Computer Science | DSA, Algorithms, System Design |
+
+</div>
+
+---
+
+## 03. SELECTED PROJECTS
+
+### 01 — Svaraa Jewels
+
+`Laravel 12` `MySQL` `Filament` `Razorpay` `Tailwind CSS`
+
+Full-stack e-commerce application.
+
+- Payment integration and webhook handling.
+- Product and media management.
+- Administrative dashboard.
+- Backend business logic and database operations.
+
+### 02 — Nexora Labs
+
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase`
+
+Student-led digital product studio focused on building scalable digital products.
+
+- Web and application development.
+- Digital product development.
+- Automation and software solutions.
+
+[Visit Nexora Labs](https://www.instagram.com/nexoralabs_tech/)
+
+### 03 — UPSUN MILK
+
+`Next.js` `TypeScript` `Supabase`
+
+Digital application project for the milk and dairy domain.
+
+- Modern web application development.
+- Supabase backend integration.
+- Structured application workflows.
+
+### 04 — Pick Your Photographer
+
+`Flutter` `Supabase` `PostgreSQL`
+
+Mobile application project connecting photography requirements with photographers.
+
+- Flutter mobile development.
+- Supabase integration.
+- PostgreSQL database structure.
+- Authentication and application workflows.
+
+### 05 — iCore ESS
+
+`Flutter` `FastAPI` `PostgreSQL`
+
+Employee self-service application involving mobile and backend development.
+
+- Flutter application development.
+- FastAPI backend integration.
+- PostgreSQL database operations.
+
+---
+
+## 04. TECHNOLOGY STACK
+
+### Languages
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,typescript,javascript,dart,php,cpp" />
+</div>
+
+### Frontend & Mobile
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nextjs,react,flutter,html,css,tailwind" />
+</div>
+
+### Backend & Databases
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,laravel,postgres,mysql,mongodb,supabase,neo4j" />
+</div>
+
+### Cloud & DevOps
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions,git,github" />
+</div>
+
+### AI & Automation
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,openai" />
+</div>
+
+`Agentic AI` · `LangGraph` · `n8n` · `Workflow Automation` · `API Integration`
+
+---
+
+## 05. GITHUB ANALYTICS
+
+<div align="center">
+
+### DEVELOPER ACTIVITY
+
+<img width="100%" src="./metrics.svg" alt="GitHub Developer Analytics"/>
+
+</div>
+
+---
+
+## 06. LEETCODE ANALYTICS
+
+<div align="center">
+
+### DATA STRUCTURES & ALGORITHMS
+
+**Consistent practice. Better logic. Stronger fundamentals.**
+
+<a href="https://leetcode.com/u/N9QOCkH6hI/">
+<img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img width="500" src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Statistics and Submission Heatmap"/>
+
+</div>
+
+**Problem-solving focus**
+
+- Data Structures and Algorithms
+- SQL and Database Problems
+- Logical Thinking
+- Time and Space Complexity
+- Programming Fundamentals
+
+---
+
+## 07. 3D CONTRIBUTION GRAPH
+
+<div align="center">
 
 <img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub Contribution Graph"/>
 
@@ -31,200 +210,63 @@
 
 ---
 
-## 01 — ENGINEERING PROFILE
-
-I'm an Information Technology undergraduate at **NPR College of Engineering and Technology (2024–2028)**.
-
-I enjoy understanding how software systems work — from backend architecture and databases to cloud infrastructure and intelligent applications.
-
-My primary engineering interests:
-
-| Domain | Focus |
-|:---|:---|
-| **Cloud Engineering** | AWS, Docker, deployment, infrastructure |
-| **Backend Engineering** | APIs, databases, authentication, system architecture |
-| **Agentic AI** | AI agents, tool calling, workflow orchestration |
-| **Data Engineering** | SQL, data modeling, pipelines, database systems |
-| **Computer Science** | DSA, problem solving, system design |
-
-My approach is simple: understand the fundamentals, build practical systems, and continuously improve engineering depth.
-
----
-
-## 02 — SELECTED PROJECTS
-
-### Svaraa Jewels
-`Laravel 12` `MySQL` `Filament` `Razorpay` `Tailwind CSS`
-
-A full-stack e-commerce application with payment integration and administrative workflows.
-
-- Payment integration and webhook handling.
-- Product and media management.
-- Administrative dashboard using Filament.
-- Backend business logic and database operations.
-
-### Nexora Labs
-`Next.js` `TypeScript` `Tailwind CSS` `Supabase`
-
-A student-led digital product studio focused on building digital solutions.
-
-- Web and application development.
-- Digital product development.
-- Automation and software solutions.
-
-[Explore Nexora Labs](https://www.instagram.com/nexoralabs_tech/)
-
-### UPSUN MILK
-`Next.js` `TypeScript` `Supabase`
-
-A digital application project for the milk and dairy domain.
-
-- Modern web application development.
-- Backend integration with Supabase.
-- Structured data and application workflows.
-
-### Pick Your Photographer — PYP
-`Flutter` `Supabase` `PostgreSQL`
-
-A mobile application project connecting photography requirements with photographers.
-
-- Flutter application development.
-- Supabase backend integration.
-- PostgreSQL database structure.
-- Authentication and application workflows.
-
-### iCore ESS
-`Flutter` `FastAPI` `PostgreSQL`
-
-An employee self-service application involving mobile and backend development.
-
-- Flutter-based application.
-- FastAPI backend integration.
-- PostgreSQL database operations.
-
----
-
-## 03 — TECHNOLOGY ECOSYSTEM
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,typescript,javascript,dart,php,cpp,sql" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,laravel,postgres,mysql,mongodb,redis,supabase,neo4j" />
-</p>
-
-### Cloud & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions,git" />
-</p>
-
-### Frontend & Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,flutter,tailwind,html,css" />
-</p>
-
-### AI & Automation
-
-<p>
-  <img src="https://skillicons.dev/icons?i=openai,python" />
-</p>
-
-`Agentic AI` · `LangGraph` · `n8n` · `Workflow Automation` · `API Integration`
-
----
-
-## 04 — GITHUB ANALYTICS
-
-<p align="center">
-  <img width="100%" src="./metrics.svg" alt="GitHub Developer Analytics"/>
-</p>
-
-### Contribution Graph
-
-<p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-gitblock.svg" alt="GitHub 3D Contribution Graph"/>
-</p>
-
-My GitHub activity reflects my continuous work across software development, engineering fundamentals, and technical exploration.
-
----
-
-## 05 — LEETCODE ANALYTICS
-
-**Problem solving is part of my engineering practice.**
-
-I use LeetCode to strengthen:
-
-- Data Structures and Algorithms.
-- Analytical and logical thinking.
-- Time and space complexity.
-- Programming fundamentals.
-- Consistent problem-solving habits.
+## 08. CERTIFICATIONS & RECOGNITION
 
 <div align="center">
 
-<a href="https://leetcode.com/u/N9QOCkH6hI/">
-  <img src="https://img.shields.io/badge/OPEN%20MY%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-leetcode-stats.vercel.app/api/card?username=N9QOCkH6hI&theme=dark" alt="LeetCode Statistics"/>
+| ACHIEVEMENT | RECOGNITION |
+|:---|:---|
+| Neo4j | Certified Professional |
+| College R&D Cell | Top 50 Elite Students |
+| Smart India Hackathon | Internal Hackathon Shortlisted Team |
+| OpenAI | Responses API and Agents SDK Basics |
 
 </div>
 
 ---
 
-## 06 — CERTIFICATIONS & RECOGNITION
-
-- **Neo4j Certified Professional**
-- Selected among the **Top 50 Elite Students** — College R&D Cell.
-- SIH Internal Hackathon — shortlisted team.
-- Completed OpenAI learning module: **Responses API and Agents SDK Basics**.
-
----
-
-## 07 — CURRENT LEARNING
-
-| Area | Learning Direction |
-|:---|:---|
-| Cloud | AWS, Docker, cloud architecture |
-| AI Systems | Agentic AI, tool calling, orchestration |
-| Backend | Scalable APIs, database architecture |
-| Data | Data engineering, SQL, pipelines |
-| Fundamentals | DSA, system design, computer science |
-
----
-
-## 08 — LET'S CONNECT
+## 09. CURRENT LEARNING
 
 <div align="center">
 
-**Interested in engineering, cloud systems, AI agents, and building useful products.**
+| DOMAIN | LEARNING DIRECTION |
+|:---|:---|
+| Cloud | AWS, Docker, Cloud Architecture |
+| AI Systems | Agentic AI, Tool Calling, Orchestration |
+| Backend | Scalable APIs, Database Architecture |
+| Data | SQL, Data Engineering, Pipelines |
+| Fundamentals | DSA, System Design, Computer Science |
 
-<br/>
+</div>
+
+---
+
+## 10. CONNECT WITH ME
+
+<div align="center">
+
+### LET'S BUILD SOMETHING MEANINGFUL.
 
 <a href="https://github.com/Aravindan-001">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/aravindansingaram">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### BUILD · LEARN · ENGINEER · ITERATE
+**BUILD · LEARN · ENGINEER · ITERATE**
 
 <sub>Focused on becoming a better engineer, one system at a time.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e63,100:111827&height=100&section=footer" width="100%"/>
 
 </div>
