@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Generate Developer Metrics
-        uses: ShawnXxy/metrics@1e49d0b
+        uses: ShawnXxy/metrics@1e49d0b8b932624dd7762147e35ccc137eda09f1
         with:
           # Authentication
           token: ${{ secrets.METRICS_TOKEN }}
