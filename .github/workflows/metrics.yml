@@ -65,7 +65,7 @@ jobs:
           plugin_lines: yes
 
           # Recent activity
-          plugin_activity: yes
+          plugin_activity: no
           plugin_activity_limit: 10
           plugin_activity_days: 30
           plugin_activity_timestamps: yes
