@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Generate Developer Metrics
-        uses: Aravindan-001/metrics@36a3c5d3e16f59d51d62dfe681d98039d5f4197c
+        uses: Aravindan-001/metrics@d7c9c5828f5a858e9bfc5d14ca0f55588825c79c
         with:
           # Authentication
           token: ${{ secrets.METRICS_TOKEN }}
@@ -69,4 +69,3 @@ jobs:
           plugin_activity_limit: 10
           plugin_activity_days: 30
           plugin_activity_timestamps: yes
-          
