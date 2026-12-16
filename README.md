@@ -1,5 +1,5 @@
-# ARAVINDAN SINGARAM
 
+# ARAVINDAN SINGARAM
 ### Cloud & Backend Engineer · AI Agent Systems · Data Engineering
 
 I build backend systems, intelligent applications, and scalable digital products — with a focus on practical engineering, system architecture, and automation.
@@ -145,6 +145,10 @@ A student-led digital product studio focused on web applications, mobile develop
 ## 04 / GITHUB ENGINEERING ACTIVITY
 
 A snapshot of my public development activity, contribution patterns, coding habits and repository work.
+
+### 3D Contribution Graph
+
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub Contribution Graph" />
 
 ### Developer Metrics
 
