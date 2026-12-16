@@ -5,17 +5,19 @@
 
 <br/>
 
-### Building systems. Exploring intelligence. Engineering for scale.
+# Aravindan Singaram
 
-**B.Tech Information Technology · NPR College of Engineering and Technology · 2024–2028**
+### Software Engineering · Intelligent Systems · Cloud Infrastructure
+
+*Building practical software. Exploring intelligent systems. Understanding engineering at scale.*
 
 <br/>
 
 <a href="https://github.com/Aravindan-001">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://github.com/Aravindan-001?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Explore-Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -26,51 +28,55 @@
 
 ---
 
-## 01 — ENGINEERING PROFILE
+## 01 / ENGINEERING PROFILE
 
-I'm a B.Tech Information Technology student interested in building practical software systems and understanding the engineering behind them.
+I'm a **B.Tech Information Technology student (2024–2028)** at NPR College of Engineering and Technology.
 
-My primary engineering interests:
+My interests are centered around building software systems, understanding backend architecture, exploring AI-powered workflows and learning cloud infrastructure.
 
-| Domain | Focus |
+### Core Engineering Interests
+
+| Domain | Focus Areas |
 |---|---|
 | **Agentic AI** | AI agents, tool integration, intelligent workflows |
-| **Cloud Engineering** | AWS, infrastructure, containers and deployment |
-| **Backend Systems** | API design, databases and scalable services |
-| **Data Engineering** | ETL, data processing and pipelines |
-| **System Design** | Distributed systems, microservices and architecture |
+| **Cloud Engineering** | AWS, infrastructure, containers, deployment |
+| **Backend Systems** | API design, databases, scalable services |
+| **Data Engineering** | ETL, data processing, data pipelines |
+| **System Design** | Distributed systems, microservices, architecture |
 
-I focus on practical implementation, engineering fundamentals, problem-solving and continuous learning.
+I focus on practical implementation, engineering fundamentals, problem-solving and continuous improvement.
 
 ---
 
-## 02 — FLAGSHIP ENGINEERING PROJECTS
+## 02 / FLAGSHIP ENGINEERING PROJECTS
 
 <div align="center">
 
-*Selected projects across mobile applications, backend engineering, institutional technology and AI.*
+*Selected projects demonstrating different areas of software engineering.*
 
 </div>
 
-### 01 / PYP — Pick Your Photographer
+### 01 — PYP | Pick Your Photographer
 
 <sub>MOBILE APPLICATION ENGINEERING</sub>
 
 **Flutter · Dart · Supabase · PostgreSQL**
 
-A photographer discovery and booking application built around a mobile-first experience.
+A photography marketplace application focused on connecting clients with photographers.
 
-**Engineering highlights**
+**Engineering Highlights**
+
 - Cross-platform mobile application development.
 - Supabase backend integration.
 - PostgreSQL database workflows.
 - Application architecture and feature implementation.
+- Mobile application and backend integration.
 
-[Explore Repository →](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
+[View Repository →](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
 
 ---
 
-### 02 / iCore ESS
+### 02 — iCore ESS
 
 <sub>EMPLOYEE SELF-SERVICE APPLICATION</sub>
 
@@ -78,42 +84,46 @@ A photographer discovery and booking application built around a mobile-first exp
 
 An employee self-service application involving mobile application development and backend integration.
 
-**Engineering highlights**
-- Flutter application development.
-- FastAPI backend services.
-- PostgreSQL data management.
-- Client-server integration.
-- API-driven application architecture.
+**Engineering Highlights**
 
-[Explore Repository →](https://github.com/Aravindan-001/icore-ess)
+- Flutter application development.
+- Python backend services.
+- FastAPI-based API architecture.
+- PostgreSQL integration.
+- Client-server communication and data workflows.
+
+[View Repository →](https://github.com/Aravindan-001/icore-ess)
 
 ---
 
-### 03 / NIC Elite
+### 03 — NIC Elite
 
 <sub>INSTITUTIONAL TECHNOLOGY · R&D PROJECT</sub>
 
 **Flutter · Python · FastAPI · PostgreSQL**
 
-A college R&D project involving mobile application development and Python backend services.
+A college R&D project involving mobile application development and backend services.
 
-**Engineering highlights**
-- Flutter-based mobile application.
-- Python backend development.
-- REST API integration.
-- PostgreSQL integration.
+**Engineering Highlights**
+
+- Flutter-based application development.
+- Python backend integration.
+- FastAPI services.
+- PostgreSQL data management.
+- Application and API architecture.
 
 ---
 
-### 04 / CIT2026 — PerceptionIQ
+### 04 — CIT2026 | PerceptionIQ
 
-<sub>AI & BRAND PERCEPTION INTELLIGENCE</sub>
+<sub>AI · BRAND PERCEPTION INTELLIGENCE</sub>
 
 **Python · FastAPI · PostgreSQL · Google Gemini**
 
 An AI-assisted platform exploring brand perception through social content, memes, images and conversations.
 
-**Engineering highlights**
+**Engineering Highlights**
+
 - Brand and topic analysis workflows.
 - Sentiment and sarcasm analysis.
 - OCR and visual-context analysis.
@@ -121,11 +131,11 @@ An AI-assisted platform exploring brand perception through social content, memes
 - FastAPI backend architecture.
 - SQLAlchemy and Alembic database workflows.
 
-[Explore Repository →](https://github.com/Aravindan-001/CIT2026)
+[View Repository →](https://github.com/Aravindan-001/CIT2026)
 
 ---
 
-## 03 — ADDITIONAL PROJECTS
+## 03 / ADDITIONAL PROJECTS
 
 | Project | Engineering Area | Repository |
 |---|---|---|
@@ -142,7 +152,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## 04 — TECHNOLOGY ECOSYSTEM
+## 04 / TECHNOLOGY ECOSYSTEM
 
 <div align="center">
 
@@ -184,7 +194,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## 05 — CURRENT ENGINEERING FOCUS
+## 05 / CURRENT ENGINEERING FOCUS
 
 <details>
 <summary><b>Cloud & Infrastructure Engineering</b></summary>
@@ -204,7 +214,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 - Model Context Protocol (MCP)
 - AI agent workflows
 - Tool integration and orchestration
-- Automated systems
+- Intelligent automation systems
 
 </details>
 
@@ -232,7 +242,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## 06 — CERTIFICATIONS & RECOGNITION
+## 06 / CERTIFICATIONS & RECOGNITION
 
 <div align="center">
 
@@ -250,45 +260,55 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## 07 — GITHUB ENGINEERING ANALYTICS
+## 07 / GITHUB ENGINEERING ANALYTICS
 
 <div align="center">
 
-<img src="./metrics.svg" width="100%" alt="GitHub Engineering Metrics" />
+<img src="./metrics.svg" width="100%" alt="GitHub Developer Metrics" />
 
 </div>
 
 ---
 
-## 08 — CONTRIBUTION HISTORY
+## 08 / CONTRIBUTION HISTORY
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="GitHub Contribution Graph" />
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="GitHub 3D Contribution Graph" />
 
 </div>
 
 ---
 
-## 09 — DEVELOPER TROPHY COLLECTION
+## 09 / GITHUB TROPHY COLLECTION
+
+<div align="center">
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Aravindan-001&theme=tokyonight&column=3&row=3&margin-w=12&margin-h=12&no-frame=true&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 10 / GITSHINE ACHIEVEMENTS
 
 <div align="center">
 
 <a href="https://gitshine.com/stats/Aravindan-001#badges">
-<img src="https://gitshine.com/badges/Aravindan-001" alt="Aravindan-001 GitHub Badges and Trophies" />
+
+<img src="https://gitshine.com/badges/Aravindan-001" alt="Aravindan-001 GitShine Achievement Badges" />
+
 </a>
 
 <br/><br/>
 
-<a href="https://gitshine.com/stats/Aravindan-001">
-View Complete GitShine Achievement Profile →
-</a>
+[View Complete GitShine Achievement Profile →](https://gitshine.com/stats/Aravindan-001)
 
 </div>
 
 ---
 
-## 10 — PROBLEM SOLVING
+## 11 / PROBLEM SOLVING
 
 <div align="center">
 
@@ -313,4 +333,3 @@ View Complete GitShine Achievement Profile →
 [GitHub Profile](https://github.com/Aravindan-001)
 
 </div>
-
