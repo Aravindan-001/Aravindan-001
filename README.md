@@ -185,22 +185,24 @@ Employee self-service application involving mobile and backend development.
 Building problem-solving skills through consistent practice.
 
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
-<img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img width="500" src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Statistics and Submission Heatmap"/>
+<img width="500" src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Baloo&ext=heatmap" alt="Aravindan's LeetCode Statistics and Submission Heatmap"/>
 
-</div>
+<br/>
 
-**Problem-solving focus**
+**Problem-Solving Focus**
 
 - Data Structures and Algorithms
 - SQL and Database Problems
 - Logical Thinking
 - Time and Space Complexity
 - Programming Fundamentals
+
+</div>
 
 ---
 
