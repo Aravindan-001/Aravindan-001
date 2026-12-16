@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:164E63&height=220&section=header&text=ARAVINDAN%20SINGARAM&fontSize=38&fontColor=F8FAFC&fontAlignY=42&desc=ENGINEERING%20SYSTEMS%20THROUGH%20CODE&descSize=14&descAlignY=63&animation=fadeIn" width="100%" />
