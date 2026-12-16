@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Generate Developer Metrics
-        uses: Aravindan-001/metrics@PASTE_FULL_40_CHARACTER_SHA_HERE
+        uses: Aravindan-001/metrics@36a3c5d3e16f59d51d62dfe681d98039d5f4197c
         with:
           # Authentication
           token: ${{ secrets.METRICS_TOKEN }}
