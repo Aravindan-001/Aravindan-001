@@ -9,23 +9,35 @@
 
 <br/>
 
-**Building systems. Exploring technology. Solving problems.**
+### Building systems. Exploring technology. Solving problems.
 
 <br/>
 
 <a href="https://github.com/Aravindan-001">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/aravindansingaram">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Aravindan-001&label=PROFILE%20VIEWS&color=0e7490&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Aravindan-001&label=PROFILE%20VIEWS&color=0e7490&style=flat-square"/>
+
+<br/><br/>
+
+<!-- GITHUB ACTIONS STATUS -->
+
+<a href="https://github.com/Aravindan-001/Aravindan-001/actions/workflows/metrics.yml">
+<img src="https://github.com/Aravindan-001/Aravindan-001/actions/workflows/metrics.yml/badge.svg?branch=main" alt="Metrics Workflow Status"/>
+</a>
+
+<a href="https://github.com/Aravindan-001/Aravindan-001/actions/workflows/profile-3d.yml">
+<img src="https://github.com/Aravindan-001/Aravindan-001/actions/workflows/profile-3d.yml/badge.svg?branch=main" alt="3D Contribution Workflow Status"/>
+</a>
 
 </div>
 
@@ -37,7 +49,7 @@ I'm an Information Technology undergraduate at **NPR College of Engineering and 
 
 I enjoy building applications, understanding backend architecture, exploring cloud infrastructure, and strengthening computer science fundamentals.
 
-My engineering interests revolve around:
+My engineering interests:
 
 - Cloud Engineering and Infrastructure
 - Backend Systems and API Architecture
@@ -52,21 +64,17 @@ I believe in learning by building, experimenting, debugging, and continuously im
 
 ## 02. ENGINEERING FOCUS
 
-<div align="center">
-
-| ENGINEERING DOMAIN | CURRENT FOCUS |
+| Domain | Focus |
 |:---|:---|
-| ☁️ Cloud Engineering | AWS, Docker, Linux, Infrastructure |
-| ⚙️ Backend Engineering | APIs, Authentication, Databases |
-| 🤖 Agentic AI | AI Agents, Tool Calling, Automation |
-| 📊 Data Engineering | SQL, Data Modeling, Pipelines |
-| 🧠 Computer Science | DSA, Algorithms, System Design |
-
-</div>
+| Cloud Engineering | AWS, Docker, Linux, Infrastructure |
+| Backend Engineering | APIs, Authentication, Databases |
+| Agentic AI | AI Agents, Tool Calling, Automation |
+| Data Engineering | SQL, Data Modeling, Pipelines |
+| Computer Science | DSA, Algorithms, System Design |
 
 ---
 
-## 03. SELECTED PROJECTS
+## 03. FEATURED PROJECTS
 
 ### 01 — Svaraa Jewels
 
@@ -101,7 +109,7 @@ Digital application project for the milk and dairy domain.
 - Supabase backend integration.
 - Structured application workflows.
 
-### 04 — Pick Your Photographer
+### 04 — Pick Your Photographer (PYP)
 
 `Flutter` `Supabase` `PostgreSQL`
 
@@ -124,9 +132,9 @@ Employee self-service application involving mobile and backend development.
 
 ---
 
-## 04. TECHNOLOGY STACK
+## 04. TECHNOLOGY ECOSYSTEM
 
-### Languages
+### Programming Languages
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,java,typescript,javascript,dart,php,cpp" />
@@ -152,11 +160,7 @@ Employee self-service application involving mobile and backend development.
 
 ### AI & Automation
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,openai" />
-</div>
-
-`Agentic AI` · `LangGraph` · `n8n` · `Workflow Automation` · `API Integration`
+`Agentic AI` · `LangGraph` · `OpenAI APIs` · `n8n` · `Workflow Automation`
 
 ---
 
@@ -178,7 +182,7 @@ Employee self-service application involving mobile and backend development.
 
 ### DATA STRUCTURES & ALGORITHMS
 
-**Consistent practice. Better logic. Stronger fundamentals.**
+Building problem-solving skills through consistent practice.
 
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
 <img src="https://img.shields.io/badge/VIEW%20LEETCODE%20PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
@@ -200,7 +204,7 @@ Employee self-service application involving mobile and backend development.
 
 ---
 
-## 07. 3D CONTRIBUTION GRAPH
+## 07. 3D GITHUB CONTRIBUTIONS
 
 <div align="center">
 
@@ -212,32 +216,24 @@ Employee self-service application involving mobile and backend development.
 
 ## 08. CERTIFICATIONS & RECOGNITION
 
-<div align="center">
-
-| ACHIEVEMENT | RECOGNITION |
+| Achievement | Recognition |
 |:---|:---|
 | Neo4j | Certified Professional |
 | College R&D Cell | Top 50 Elite Students |
 | Smart India Hackathon | Internal Hackathon Shortlisted Team |
 | OpenAI | Responses API and Agents SDK Basics |
 
-</div>
-
 ---
 
 ## 09. CURRENT LEARNING
 
-<div align="center">
-
-| DOMAIN | LEARNING DIRECTION |
+| Domain | Learning Direction |
 |:---|:---|
 | Cloud | AWS, Docker, Cloud Architecture |
 | AI Systems | Agentic AI, Tool Calling, Orchestration |
 | Backend | Scalable APIs, Database Architecture |
 | Data | SQL, Data Engineering, Pipelines |
 | Fundamentals | DSA, System Design, Computer Science |
-
-</div>
 
 ---
 
