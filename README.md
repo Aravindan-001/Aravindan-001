@@ -1,21 +1,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,75:164E63,100:0F766E&height=245&section=header&text=ARAVINDAN%20SINGARAM&fontSize=42&fontColor=F8FAFC&fontAlignY=39&desc=AGENTIC%20AI%20%20%7C%20%20CLOUD%20ENGINEERING%20%20%7C%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,35:0F172A,70:164E63,100:0F766E&height=250&section=header&text=ARAVINDAN%20SINGARAM&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=AGENTIC%20AI%20%20%2F%2F%20%20CLOUD%20ENGINEERING%20%20%2F%2F%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=62&animation=fadeIn" width="100%" />
 
 <br/>
 
-### Engineering intelligent systems. Building for scale.
+### BUILDING SYSTEMS. EXPLORING INTELLIGENCE. ENGINEERING FOR SCALE.
 
 B.Tech Information Technology · NPR College of Engineering and Technology · 2024–2028
 
 <br/>
 
 <a href="https://github.com/Aravindan-001">
-<img src="https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://github.com/Aravindan-001?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-Projects-0F766E?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/Explore-Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -24,27 +24,25 @@ B.Tech Information Technology · NPR College of Engineering and Technology · 20
 
 ## 01 / ENGINEERING PROFILE
 
-I'm a B.Tech Information Technology student interested in building practical software systems and understanding the engineering behind them.
+I'm an Information Technology student interested in building practical software systems and understanding the engineering behind them.
 
-My primary engineering interests:
+My primary interests are:
 
-| Domain | Focus |
-|---|---|
-| **Agentic AI** | AI agents, tool integration, intelligent workflows |
-| **Cloud Engineering** | AWS, infrastructure, containers and deployment |
-| **Backend Systems** | API design, databases and scalable services |
-| **Data Engineering** | ETL, data processing and pipelines |
-| **System Design** | Distributed systems, microservices and architecture |
+- **Agentic AI Systems** — AI agents, tool integration, intelligent workflows and automation.
+- **Cloud Engineering** — Infrastructure, containers, deployment and cloud-native systems.
+- **Backend Engineering** — API architecture, databases and scalable services.
+- **Data Engineering** — ETL workflows, data processing and pipelines.
+- **System Design** — Distributed systems, architecture and engineering fundamentals.
 
-I focus on practical implementation, engineering fundamentals, problem-solving and continuous learning.
+My approach is to learn through implementation, understand how components work together, and continuously improve through practical engineering.
 
 ---
 
-## 02 / FLAGSHIP ENGINEERING PROJECTS
+## 02 / FLAGSHIP PROJECTS
 
 <div align="center">
 
-*Selected projects across mobile applications, backend engineering, institutional technology and AI.*
+*Selected engineering projects across mobile, backend, institutional and AI systems.*
 
 </div>
 
@@ -56,13 +54,14 @@ I focus on practical implementation, engineering fundamentals, problem-solving a
 
 A photography marketplace application focused on connecting clients with photographers.
 
+**Engineering focus**
 - Cross-platform mobile application development.
 - Supabase backend integration.
 - PostgreSQL database workflows.
-- Photographer discovery and booking workflows.
-- Application architecture and feature implementation.
+- Photographer discovery and booking functionality.
+- Application architecture and data management.
 
-[View Repository →](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
+[Repository →](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
 
 ---
 
@@ -72,15 +71,16 @@ A photography marketplace application focused on connecting clients with photogr
 
 **Flutter · Python · FastAPI · PostgreSQL**
 
-An employee self-service application exploring mobile and backend system integration.
+An employee self-service application exploring mobile application and backend integration.
 
+**Engineering focus**
 - Flutter application development.
-- FastAPI backend services.
-- PostgreSQL data management.
-- Client-server integration.
-- API-driven application architecture.
+- Python backend services.
+- FastAPI API architecture.
+- PostgreSQL integration.
+- Client-server communication.
 
-[View Repository →](https://github.com/Aravindan-001/icore-ess)
+[Repository →](https://github.com/Aravindan-001/icore-ess)
 
 ---
 
@@ -92,10 +92,11 @@ An employee self-service application exploring mobile and backend system integra
 
 A college R&D project involving mobile application development and backend services.
 
-- Flutter-based application.
+**Engineering focus**
+- Flutter mobile application.
 - Python backend development.
 - REST API integration.
-- PostgreSQL integration.
+- PostgreSQL database integration.
 
 ---
 
@@ -107,20 +108,21 @@ A college R&D project involving mobile application development and backend servi
 
 An AI-assisted platform exploring brand perception through social content, memes, images and conversations.
 
+**Engineering focus**
 - Brand and topic analysis workflows.
 - Sentiment and sarcasm analysis.
 - OCR and visual-context analysis.
-- Google Gemini AI integration.
+- Google Gemini integration.
 - FastAPI backend architecture.
 - SQLAlchemy and Alembic database workflows.
 
-[View Repository →](https://github.com/Aravindan-001/CIT2026)
+[Repository →](https://github.com/Aravindan-001/CIT2026)
 
 ---
 
 ## 03 / ADDITIONAL PROJECTS
 
-| Project | Engineering Area | Repository |
+| Project | Engineering Area | Source |
 |---|---|---|
 | Nexora Labs | Digital Product Development | [GitHub](https://github.com/Aravindan-001/nexora-website) |
 | AI Legal Documentation Assistant | AI Applications | [GitHub](https://github.com/Aravindan-001/AI_Powered_Legal_Documentation_Assistant) |
@@ -169,7 +171,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 <br/><br/>
 
-### DEVELOPER TOOLS
+### DEVELOPMENT TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
 
@@ -197,7 +199,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 - Model Context Protocol (MCP)
 - AI agent workflows
 - Tool integration and orchestration
-- Intelligent automation systems
+- Automated systems
 
 </details>
 
@@ -247,7 +249,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 <div align="center">
 
-<img src="./metrics.svg" width="100%" alt="GitHub Engineering Metrics" />
+<img src="./metrics.svg" width="100%" alt="GitHub Developer Metrics" />
 
 </div>
 
@@ -263,70 +265,29 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## 09 / GITHUB TROPHY COLLECTION
+## 09 / ACHIEVEMENTS & TROPHY COLLECTION
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Aravindan-001&theme=algolia&no-frame=true&no-bg=true&column=3&margin-w=10&margin-h=10" alt="GitHub Trophy Collection" />
+### GITSHINE DEVELOPER TROPHIES
+
+<br/>
+
+<a href="https://gitshine.com/stats/Aravindan-001#badges">
+
+<img src="https://gitshine.com/badges/Aravindan-001" alt="Aravindan-001 GitHub Achievement Trophies" width="100%" />
+
+</a>
+
+<br/><br/>
+
+[VIEW ALL ACHIEVEMENTS →](https://gitshine.com/stats/Aravindan-001#badges)
 
 </div>
 
 ---
 
-## 10 / GITSHINE TROPHY COLLECTION
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-<h1>🏆</h1>
-<b>MASTER POLYGLOT</b>
-<br/>
-<sub>GitShine Achievement</sub>
-</td>
-<td align="center" width="33%">
-<h1>🏆</h1>
-<b>GREAT DEVELOPER</b>
-<br/>
-<sub>GitShine Achievement</sub>
-</td>
-<td align="center" width="33%">
-<h1>🏆</h1>
-<b>GREAT MANAGER</b>
-<br/>
-<sub>GitShine Achievement</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-<h1>🏆</h1>
-<b>FORKER</b>
-<br/>
-<sub>GitShine Achievement</sub>
-</td>
-<td align="center" width="33%">
-<h1>🏆</h1>
-<b>STARGAZER</b>
-<br/>
-<sub>GitShine Achievement</sub>
-</td>
-<td align="center" width="33%">
-<h1>🏆</h1>
-<b>CONTRIBUTOR</b>
-<br/>
-<sub>GitShine Achievement</sub>
-</td>
-</tr>
-</table>
-
-<a href="https://gitshine.in/">Explore GitShine →</a>
-
-</div>
-
----
-
-## 11 / PROBLEM SOLVING
+## 10 / PROBLEM SOLVING
 
 <div align="center">
 
@@ -334,7 +295,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 <br/><br/>
 
-[Explore LeetCode Profile →](https://leetcode.com/)
+[EXPLORE LEETCODE PROFILE →](https://leetcode.com/)
 
 </div>
 
@@ -342,11 +303,9 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:0F172A,100:020617&height=115&section=footer&text=BUILD%20%20%E2%80%A2%20%20EXPERIMENT%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=16&fontColor=F8FAFC&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,50:0F172A,100:020617&height=120&section=footer&text=BUILD%20%20%E2%80%A2%20%20EXPERIMENT%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=17&fontColor=F8FAFC&fontAlignY=55" width="100%" />
 
 ### Learning by building. Growing through engineering.
-
-**Aravindan Singaram**
 
 [GitHub Profile](https://github.com/Aravindan-001)
 
