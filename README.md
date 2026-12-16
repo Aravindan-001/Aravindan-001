@@ -1,30 +1,30 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ECFEFF,50:CCFBF1,100:DBEAFE&height=210&section=header&text=ARAVINDAN%20SINGARAM&fontSize=43&fontColor=134E4A&fontAlignY=38&desc=AGENTIC%20AI%20%7C%20CLOUD%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS&descAlignY=62&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ECFEFF,40:CCFBF1,100:DBEAFE&height=230&section=header&text=ARAVINDAN%20SINGARAM&fontSize=46&fontColor=134E4A&fontAlignY=38&desc=ENGINEERING%20SCALABLE%20SYSTEMS%20%7C%20EXPLORING%20INTELLIGENT%20TECHNOLOGIES&descAlignY=62&descSize=13" width="100%"/>
 
 <br/>
 
 <a href="https://github.com/Aravindan-001">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/aravindan-singaram">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/nexoralabs_tech/">
-<img src="https://img.shields.io/badge/Nexora_Labs-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nexora_Labs-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=21&pause=1200&color=0F766E&center=true&vCenter=true&width=750&lines=Building+Agentic+AI+Systems;Exploring+Cloud+%26+DevOps+Engineering;Designing+Backend+%26+Data+Systems;Learning+by+Building+Real+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1300&color=0F766E&center=true&vCenter=true&width=800&lines=Agentic+AI+%26+Intelligent+Systems;Cloud+%26+DevOps+Engineering;Backend+Architecture+%26+Data+Systems;Building%2C+Learning+%26+Engineering" />
 
-<br/>
+<br/><br/>
 
-**B.Tech Information Technology | 2024 – 2028**
+**B.Tech Information Technology · 2024–2028**
 
 NPR College of Engineering and Technology
 
@@ -32,54 +32,72 @@ NPR College of Engineering and Technology
 
 ---
 
-## 01 / About Me
+<div align="center">
 
-I'm an Information Technology student interested in building scalable software systems and understanding the engineering behind modern applications.
+### ENGINEERING INTERESTS
 
-My primary areas of interest are:
+`Agentic AI` &nbsp; `Cloud Engineering` &nbsp; `DevOps` &nbsp; `Backend Systems` &nbsp; `Data Engineering`
 
-- **Agentic AI** — AI agents, tool calling, orchestration and MCP.
-- **Cloud Engineering** — Cloud infrastructure and deployment.
-- **DevOps Engineering** — Containers, CI/CD and automation.
-- **Backend Systems** — API architecture, databases and system design.
-- **Data Engineering** — Data pipelines, SQL and workflow automation.
+</div>
 
-I enjoy exploring how different engineering components work together to build reliable, scalable and maintainable systems.
+## 01 — About
+
+I'm an Information Technology student focused on understanding and building modern software systems.
+
+My interests lie at the intersection of **intelligent systems, cloud infrastructure, backend engineering and data-driven applications.**
+
+I enjoy working across the engineering lifecycle — understanding a problem, designing an architecture, developing APIs, integrating databases, automating workflows and exploring deployment infrastructure.
+
+**What I focus on:**
+
+- Engineering scalable and maintainable backend systems.
+- Exploring agentic AI, tool calling and intelligent workflows.
+- Understanding cloud infrastructure and DevOps practices.
+- Strengthening data structures, algorithms and system design.
+- Building practical applications to develop engineering fundamentals.
 
 ---
 
-## 02 / Engineering Focus
+## 02 — Engineering Domains
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Agentic AI Systems
+### 01. Agentic AI
 
-Exploring intelligent agents, tool integrations, workflow orchestration and AI application architecture.
+Exploring intelligent systems that interact with tools, APIs and external services.
+
+`AI Agents` `Tool Calling` `MCP` `Orchestration`
 
 </td>
 <td width="50%" valign="top">
 
-### Cloud Engineering
+### 02. Cloud Engineering
 
-Learning infrastructure, cloud platforms, deployment strategies and scalable environments.
+Understanding cloud infrastructure, deployment environments and scalable architecture.
+
+`AWS` `Infrastructure` `Deployment` `Networking`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Backend Architecture
+### 03. Backend Engineering
 
-Building APIs, database-driven applications, authentication systems and backend services.
+Developing API-driven systems, database integrations and application architecture.
+
+`REST APIs` `FastAPI` `Node.js` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-### Data Engineering
+### 04. Data Engineering
 
-Exploring SQL, data workflows, automation, ETL concepts and information pipelines.
+Exploring data workflows, structured information and automated processing systems.
+
+`SQL` `ETL` `Automation` `Data Pipelines`
 
 </td>
 </tr>
@@ -87,46 +105,44 @@ Exploring SQL, data workflows, automation, ETL concepts and information pipeline
 
 ---
 
-## 03 / Project Portfolio
+## 03 — Selected Engineering Projects
 
-Projects organised by engineering domain, with technology stacks and direct repository access.
+A curated collection of applications, platforms and engineering experiments.
 
-### A. Full-Stack & Web Applications
+### FULL-STACK & WEB ENGINEERING
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Nexora Labs
+<h3>Nexora Labs</h3>
 
-<sub>DIGITAL PRODUCT STUDIO</sub>
+<sub>01 / DIGITAL PRODUCT STUDIO</sub>
 
-A student-led digital product studio website focused on scalable digital experiences and software solutions.
+A student-led digital product studio building websites, applications and automation solutions.
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase" height="35"/>
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase" height="36"/>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/Aravindan-001/nexora-website">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/nexora-website"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <a href="https://www.instagram.com/nexoralabs_tech/">Instagram ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### Svaraa Jewels
+<h3>Svaraa Jewels</h3>
 
-<sub>E-COMMERCE PLATFORM</sub>
+<sub>02 / E-COMMERCE ENGINEERING</sub>
 
-An e-commerce application with product management, administrative workflows and online payment integration.
+An e-commerce system with product management, administrative workflows and payment integration.
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,tailwind" height="35"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,tailwind" height="36"/>
 
-<br/>
+<br/><br/>
 
-<sub>Filament Admin · Razorpay Integration</sub>
+<sub>Filament · Razorpay · MySQL</sub>
 
 <br/><br/>
 
@@ -137,13 +153,13 @@ An e-commerce application with product management, administrative workflows and 
 <tr>
 <td width="50%" valign="top">
 
-### UPSUN MILK
+<h3>UPSUN MILK</h3>
 
-<sub>BUSINESS WEB APPLICATION</sub>
+<sub>03 / BUSINESS WEB APPLICATION</sub>
 
-A modern web application built with a Next.js frontend and Supabase backend.
+A modern business application developed with a Next.js frontend and Supabase backend.
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind" height="35"/>
+<img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind" height="36"/>
 
 <br/><br/>
 
@@ -152,315 +168,226 @@ A modern web application built with a Next.js frontend and Supabase backend.
 </td>
 <td width="50%" valign="top">
 
-### AI Legal Documentation Assistant
+<h3>AI Legal Documentation Assistant</h3>
 
-<sub>AI APPLICATION</sub>
+<sub>04 / AI APPLICATION</sub>
 
-An application focused on AI-assisted legal documentation and document generation workflows.
+An AI-assisted legal documentation project focused on document generation workflows.
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs" height="35"/>
+<img src="https://skillicons.dev/icons?i=ts,nodejs" height="36"/>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/Aravindan-001/AI_Powered_Legal_Documentation_Assistant">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/AI_Powered_Legal_Documentation_Assistant"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 </table>
 
-### B. Mobile Applications & Digital Platforms
+### MOBILE APPLICATIONS & PLATFORMS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### PYP — Pick Your Photographer
+<h3>PYP — Pick Your Photographer</h3>
 
-<sub>PHOTOGRAPHY MARKETPLACE · MOBILE</sub>
+<sub>05 / MOBILE MARKETPLACE</sub>
 
-A cross-platform photography marketplace designed to connect customers with photographers.
+A cross-platform photography marketplace connecting customers and photographers.
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,supabase,postgres" height="35"/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,supabase,postgres" height="36"/>
 
-<br/>
+<br/><br/>
 
 <sub>Razorpay Payment Integration</sub>
 
 <br/><br/>
 
-<a href="https://github.com/Aravindan-001/PYP-NEXORA-CLIENT">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/PYP-NEXORA-CLIENT"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### iCore ESS / eBaConnect
+<h3>iCore ESS / eBaConnect</h3>
 
-<sub>EMPLOYEE SELF-SERVICE · MOBILE</sub>
+<sub>06 / EMPLOYEE SELF-SERVICE</sub>
 
-A mobile employee self-service application backed by a dedicated API and database.
+A mobile employee self-service application with an API-driven backend.
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres" height="35"/>
-
-<br/>
-
-<sub>FastAPI Backend · PostgreSQL</sub>
+<img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres" height="36"/>
 
 <br/><br/>
 
-<a href="https://github.com/Aravindan-001/icore-ess">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<sub>FastAPI · PostgreSQL</sub>
+
+<br/><br/>
+
+<a href="https://github.com/Aravindan-001/icore-ess"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### JetBrain Coders
+<h3>JetBrain Coders</h3>
 
-<sub>SIH 2025 · CAREER EDUCATION PLATFORM</sub>
+<sub>07 / SIH 2025 · CAREER EDUCATION</sub>
 
-A team-developed career education and advisory platform for the Smart India Hackathon internal selection process.
+A team-developed career education and advisory platform shortlisted in the internal hackathon process.
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,supabase" height="35"/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,supabase" height="36"/>
 
-<br/>
+<br/><br/>
 
 <sub>PostgreSQL · TensorFlow · Firebase</sub>
 
 <br/><br/>
 
-<a href="https://github.com/Aravindan-001/JetBrain-Coders">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/JetBrain-Coders"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### Employee Onboarding Automation
+<h3>Employee Onboarding Automation</h3>
 
-<sub>BUSINESS WORKFLOW AUTOMATION</sub>
+<sub>08 / BUSINESS AUTOMATION</sub>
 
-An automated employee onboarding workflow with welcome messages and notification emails.
+An automated onboarding workflow for welcome messages and employee notifications.
 
-<img src="https://skillicons.dev/icons?i=n8n,docker" height="35"/>
+<img src="https://skillicons.dev/icons?i=n8n,docker" height="36"/>
 
 <br/><br/>
 
-<a href="https://github.com/Aravindan-001/Employee-Onboarding-Automation-with-Welcome-and-notification-Emails">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/Employee-Onboarding-Automation-with-Welcome-and-notification-Emails"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 </table>
 
-### C. Cloud & DevOps Engineering
+### CLOUD & DEVOPS ENGINEERING
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Cloud & DevOps Platform
+<h3>Cloud & DevOps Platform</h3>
 
-<sub>INFRASTRUCTURE ENGINEERING</sub>
+<sub>09 / INFRASTRUCTURE ENGINEERING</sub>
 
-A dedicated repository for exploring cloud engineering, infrastructure and DevOps practices.
+A dedicated engineering repository for cloud, infrastructure and DevOps experimentation.
 
-<img src="https://skillicons.dev/icons?i=python,aws,docker,linux,githubactions" height="35"/>
+<img src="https://skillicons.dev/icons?i=python,aws,docker,linux,githubactions" height="36"/>
 
 <br/><br/>
 
-<a href="https://github.com/Aravindan-001/cloud-devops-platform">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/cloud-devops-platform"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### Daily Tech Intelligence
+<h3>Daily Tech Intelligence</h3>
 
-<sub>INFORMATION AUTOMATION</sub>
+<sub>10 / INFORMATION AUTOMATION</sub>
 
 A workflow automation project for collecting and organising daily technology intelligence.
 
-<img src="https://skillicons.dev/icons?i=n8n,python" height="35"/>
+<img src="https://skillicons.dev/icons?i=n8n,python" height="36"/>
 
 <br/><br/>
 
-<a href="https://github.com/Aravindan-001/daily-tech-intelligence-n8n">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/Aravindan-001/daily-tech-intelligence-n8n"><img src="https://img.shields.io/badge/Source_Code-0F766E?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 </table>
 
-### D. AI, Automation & Data Intelligence
+### AI, AUTOMATION & DATA INTELLIGENCE
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Market Research Business Case Generator
-
-<sub>AI RESEARCH & ANALYSIS</sub>
-
-A research workflow combining multiple AI services for business case generation.
-
-<img src="https://skillicons.dev/icons?i=ts" height="35"/>
-
-<br/>
-
-<sub>GPT-4o · Perplexity · Claude</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Aravindan-001/Market-Research-Business-Case-Generator-with-GPT-4o-Perplexity-Claude">↗ Repository</a>
-
-</td>
-<td width="50%" valign="top">
-
-### Autonomous Case Study Generator
-
-<sub>AGENTIC WORKFLOW AUTOMATION</sub>
-
-An automated case study generation workflow with Google Docs integration.
-
-<img src="https://skillicons.dev/icons?i=python" height="35"/>
-
-<br/>
-
-<sub>Google Docs Integration</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Aravindan-001/Autonomous-Case-Study-Generator-with-Google-Docs-Integration">↗ Repository</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Cryptocurrency Intelligence Assistant
-
-<sub>FINANCIAL DATA INTELLIGENCE</sub>
-
-A cryptocurrency-focused financial intelligence and analysis project.
-
-<img src="https://skillicons.dev/icons?i=python" height="35"/>
-
-<br/><br/>
-
-<a href="https://github.com/Aravindan-001/Cryptocurrency-Financial-Intelligence-Analysis-Assistant">↗ Repository</a>
-
-</td>
-<td width="50%" valign="top">
-
-### Indian Stock Market Intelligence Assistant
-
-<sub>MARKET RESEARCH & ANALYTICS</sub>
-
-A financial intelligence project focused on Indian stock market research and analysis.
-
-<img src="https://skillicons.dev/icons?i=python" height="35"/>
-
-<br/><br/>
-
-<a href="https://github.com/Aravindan-001/Indian-Stock-Market-Financial-Intelligence-Assistant">↗ Repository</a>
-
-</td>
-</tr>
-</table>
+| Project | Category | Repository |
+|---|---|---|
+| Market Research Business Case Generator | AI Research | [Source Code ↗](https://github.com/Aravindan-001/Market-Research-Business-Case-Generator-with-GPT-4o-Perplexity-Claude) |
+| Autonomous Case Study Generator | AI Automation | [Source Code ↗](https://github.com/Aravindan-001/Autonomous-Case-Study-Generator-with-Google-Docs-Integration) |
+| Cryptocurrency Intelligence Assistant | Financial Intelligence | [Source Code ↗](https://github.com/Aravindan-001/Cryptocurrency-Financial-Intelligence-Analysis-Assistant) |
+| Indian Stock Market Intelligence Assistant | Financial Analytics | [Source Code ↗](https://github.com/Aravindan-001/Indian-Stock-Market-Financial-Intelligence-Assistant) |
 
 ---
 
-## 04 / Technology Stack
+## 04 — Technology Ecosystem
 
-Technologies used across projects, development workflows and engineering experiments.
+Technologies used across application development, backend engineering, data platforms and infrastructure experiments.
 
-### Programming Languages
+### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,dart,php,html,css" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,dart,php,html,css"/>
 </p>
 
 ### Frontend & Mobile
 
 <p>
-<img src="https://skillicons.dev/icons?i=nextjs,react,flutter,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,flutter,tailwind,bootstrap"/>
 </p>
 
-### Backend & Frameworks
+### Backend & API Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel"/>
 </p>
 
-### Databases & Data Platforms
+### Database & Graph Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,redis,mongodb,neo4j" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,redis,mongodb,neo4j"/>
 </p>
 
 ### Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,githubactions" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,githubactions"/>
 </p>
 
-### Tools & Integrations
+### Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
 </p>
 
 ---
 
-## 05 / Currently Learning & Exploring
+## 05 — Currently Exploring
 
-Technologies and concepts I'm exploring to strengthen my engineering foundation.
+Technologies and concepts I'm exploring to expand my engineering foundation.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Cloud & Infrastructure
+**Cloud & Infrastructure**
 
-- AWS
+- AWS Architecture
 - EC2, S3, IAM, VPC
-- Docker
-- Kubernetes
+- Docker & Kubernetes
 - Terraform
+- Infrastructure as Code
 
 </td>
 <td width="50%" valign="top">
 
-### Agentic AI
+**Agentic AI**
 
 - LangChain
 - LangGraph
-- Model Context Protocol (MCP)
+- MCP
 - Tool Calling
-- Multi-Agent Workflows
+- Multi-Agent Systems
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Data Engineering
+**Data Engineering**
 
 - Apache Kafka
 - Apache Airflow
@@ -471,7 +398,7 @@ Technologies and concepts I'm exploring to strengthen my engineering foundation.
 </td>
 <td width="50%" valign="top">
 
-### Backend & Systems
+**Systems Engineering**
 
 - Redis
 - Microservices
@@ -485,28 +412,28 @@ Technologies and concepts I'm exploring to strengthen my engineering foundation.
 
 ---
 
-## 06 / GitHub Analytics
+## 06 — GitHub Developer Analytics
 
 <div align="center">
 
-<img width="100%" src="./metrics.svg" alt="GitHub Developer Metrics"/>
+<img src="./metrics.svg" width="100%" alt="GitHub Metrics"/>
 
 <br/><br/>
 
 <a href="https://github.com/Aravindan-001?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 07 / LeetCode & Problem Solving
+## 07 — Problem Solving
 
 <div align="center">
 
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
-<img width="80%" src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=light&font=Inter&ext=heatmap" alt="LeetCode Statistics"/>
+<img src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=light&font=Inter&ext=heatmap" width="80%" alt="LeetCode Statistics"/>
 </a>
 
 <br/><br/>
@@ -519,17 +446,17 @@ Technologies and concepts I'm exploring to strengthen my engineering foundation.
 
 ---
 
-## 08 / Contribution Graph
+## 08 — Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="./profile-3d-contrib/profile-gitblock.svg" alt="3D GitHub Contribution Graph"/>
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="GitHub Contribution Graph"/>
 
 </div>
 
 ---
 
-## 09 / Certifications & Recognition
+## 09 — Certifications & Recognition
 
 <table>
 <tr>
@@ -554,13 +481,15 @@ Technologies and concepts I'm exploring to strengthen my engineering foundation.
 
 ---
 
-## 10 / Connect With Me
+## 10 — Connect
 
 <div align="center">
 
-I'm interested in connecting with developers, engineers and builders working on cloud infrastructure, agentic AI, backend systems and automation.
+**Interested in engineering, intelligent systems and building meaningful technology?**
 
-<br/><br/>
+Let's connect and exchange ideas.
+
+<br/>
 
 <a href="https://github.com/Aravindan-001">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -574,6 +503,6 @@ I'm interested in connecting with developers, engineers and builders working on 
 
 <br/><br/>
 
-**Learn continuously. Build consistently. Engineer thoughtfully.**
+<sub>Learn continuously · Build consistently · Engineer thoughtfully</sub>
 
 </div>
