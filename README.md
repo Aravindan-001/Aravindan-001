@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ECFEFF,40:CCFBF1,100:DBEAFE&height=230&section=header&text=ARAVINDAN%20SINGARAM&fontSize=46&fontColor=134E4A&fontAlignY=38&desc=AGENTIC%20AI%20%7C%20CLOUD%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS&descAlignY=62&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,45:134E4A,100:0F766E&height=250&section=header&text=ARAVINDAN%20SINGARAM&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AGENTIC%20AI%20%20%7C%20%20CLOUD%20ENGINEERING%20%20%7C%20%20BACKEND%20SYSTEMS&descAlignY=59&descSize=14&descColor=CCFBF1" width="100%"/>
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1300&color=0F766E&center=true&vCenter=true&width=800&lines=Exploring+Agentic+AI+%26+Intelligent+Systems;Learning+Cloud+%26+DevOps+Engineering;Building+Backend+%26+Data+Systems;Learning+Continuously.+Building+Practically." />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&pause=1400&color=0F766E&center=true&vCenter=true&width=850&lines=Exploring+Agentic+AI+%26+Intelligent+Systems;Learning+Cloud+%26+DevOps+Engineering;Building+Backend+%26+Data+Systems;Engineering+Through+Continuous+Learning+%26+Building" />
 
 <br/><br/>
 
@@ -28,76 +28,82 @@
 
 NPR College of Engineering and Technology
 
+<br/>
+
+`AGENTIC AI` &nbsp; `CLOUD` &nbsp; `BACKEND` &nbsp; `DEVOPS` &nbsp; `DATA ENGINEERING`
+
 </div>
 
 ---
 
 <div align="center">
 
-### ENGINEERING FOCUS
+### ENGINEERING MINDSET
 
-`Agentic AI` &nbsp; `Cloud Engineering` &nbsp; `DevOps` &nbsp; `Backend Systems` &nbsp; `Data Engineering` &nbsp; `System Design`
+**Understand the problem. Design the system. Build the solution.**
+
+<sub>Learning continuously · Building practically · Engineering thoughtfully</sub>
 
 </div>
 
-## 01 — About Me
+## 01 / ABOUT
 
-I'm an Information Technology undergraduate interested in building reliable software systems and understanding the engineering principles behind modern applications.
+I'm an Information Technology undergraduate interested in building modern software systems and understanding the engineering principles behind them.
 
-My primary interests are **Agentic AI, Cloud Engineering, Backend Systems and Data Engineering**.
+My primary areas of interest are **Agentic AI, Cloud Engineering and Backend Systems**, with a growing focus on data engineering, infrastructure and system design.
 
-I enjoy exploring how different engineering components work together — from API design and database architecture to intelligent automation, infrastructure and deployment.
+I enjoy exploring how different components work together — from API design and database architecture to intelligent workflows, cloud infrastructure and application deployment.
 
-My approach is to learn by building, experiment with real-world technologies, and strengthen my fundamentals through practical implementation.
+Rather than focusing on a single framework, I aim to develop a strong understanding of the systems, technologies and engineering decisions behind real-world applications.
 
-**Current engineering priorities:**
+### What I Work On
 
-- Exploring agentic AI systems, tool calling and workflow orchestration.
-- Understanding cloud infrastructure, networking and deployment.
-- Developing API-driven backend applications.
-- Learning database design and data processing workflows.
-- Strengthening DSA, problem-solving and system design fundamentals.
+- **Intelligent Systems:** Exploring AI agents, tool calling, MCP and workflow orchestration.
+- **Cloud Engineering:** Learning cloud infrastructure, deployment, networking and automation.
+- **Backend Development:** Building APIs, database integrations and application workflows.
+- **Data Engineering:** Exploring structured data, ETL and automated processing.
+- **Engineering Fundamentals:** Practising DSA, problem-solving and system design.
 
 ---
 
-## 02 — Engineering Domains
+## 02 / ENGINEERING DOMAINS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Agentic AI & Intelligent Systems
+### 01 — Agentic AI
 
-Exploring systems that use models, tools and external services to perform multi-step tasks.
+Exploring intelligent systems that interact with models, tools, APIs and external services.
 
 `AI Agents` `Tool Calling` `MCP` `Orchestration`
 
 </td>
 <td width="50%" valign="top">
 
-### 02. Cloud & DevOps Engineering
+### 02 — Cloud Engineering
 
-Learning infrastructure, deployment environments and automation practices for reliable applications.
+Understanding cloud infrastructure, application deployment and scalable environments.
 
-`AWS` `Docker` `CI/CD` `Linux`
+`AWS` `Docker` `Linux` `CI/CD`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03. Backend Engineering
+### 03 — Backend Systems
 
-Building API-driven applications with database integration, authentication and backend workflows.
+Developing API-driven applications with database integration and structured backend workflows.
 
 `REST APIs` `FastAPI` `Node.js` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Data Engineering
+### 04 — Data Engineering
 
-Exploring structured data, automated processing and data pipeline concepts.
+Exploring data processing, automated workflows and the foundations of data pipelines.
 
 `SQL` `ETL` `Automation` `Data Pipelines`
 
@@ -107,11 +113,11 @@ Exploring structured data, automated processing and data pipeline concepts.
 
 ---
 
-## 03 — Selected Engineering Projects
+## 03 / FEATURED ENGINEERING PROJECTS
 
-A selection of applications, platforms and technical experiments I've worked on.
+A selection of applications, platforms and technical experiments across different engineering domains.
 
-### Full-Stack & Web Applications
+### FULL-STACK & WEB ENGINEERING
 
 <table>
 <tr>
@@ -119,11 +125,11 @@ A selection of applications, platforms and technical experiments I've worked on.
 
 ### Nexora Labs
 
-**01 / DIGITAL PRODUCT STUDIO**
+<sub>01 / DIGITAL PRODUCT STUDIO</sub>
 
 A student-led digital product initiative focused on building websites, applications and automation solutions.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase" height="36"/>
 
@@ -140,11 +146,11 @@ A student-led digital product initiative focused on building websites, applicati
 
 ### Svaraa Jewels
 
-**02 / E-COMMERCE — CLIENT PROJECT**
+<sub>02 / E-COMMERCE — CLIENT PROJECT</sub>
 
 An e-commerce application involving product management, administrative workflows and payment integration.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,tailwind" height="36"/>
 
@@ -152,7 +158,7 @@ An e-commerce application involving product management, administrative workflows
 
 `Blade` `Filament` `Razorpay` `Cloud Image Storage`
 
-<sub>Client project — source repository is not publicly available.</sub>
+<sub>Client project. Public source repository unavailable.</sub>
 
 </td>
 </tr>
@@ -161,11 +167,11 @@ An e-commerce application involving product management, administrative workflows
 
 ### UPSUN MILK
 
-**03 / BUSINESS WEB APPLICATION**
+<sub>03 / BUSINESS WEB APPLICATION</sub>
 
-A business-oriented web application developed with a modern frontend and backend-as-a-service architecture.
+A business-oriented web application developed with a modern frontend and Supabase backend.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,tailwind" height="36"/>
 
@@ -178,11 +184,11 @@ A business-oriented web application developed with a modern frontend and backend
 
 ### AI Legal Documentation Assistant
 
-**04 / AI APPLICATION**
+<sub>04 / AI APPLICATION</sub>
 
 An AI-assisted legal documentation project focused on document generation workflows.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=ts,nodejs" height="36"/>
 
@@ -196,7 +202,7 @@ An AI-assisted legal documentation project focused on document generation workfl
 </tr>
 </table>
 
-### Mobile Applications & Platforms
+### MOBILE APPLICATIONS & PLATFORMS
 
 <table>
 <tr>
@@ -204,11 +210,11 @@ An AI-assisted legal documentation project focused on document generation workfl
 
 ### PYP — Pick Your Photographer
 
-**05 / MOBILE MARKETPLACE**
+<sub>05 / MOBILE MARKETPLACE</sub>
 
 A cross-platform photography marketplace concept connecting customers and photographers.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,supabase,postgres" height="36"/>
 
@@ -227,11 +233,11 @@ A cross-platform photography marketplace concept connecting customers and photog
 
 ### iCore ESS / eBaConnect
 
-**06 / EMPLOYEE SELF-SERVICE**
+<sub>06 / EMPLOYEE SELF-SERVICE</sub>
 
 A mobile employee self-service application with an API-driven backend architecture.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres" height="36"/>
 
@@ -252,11 +258,11 @@ A mobile employee self-service application with an API-driven backend architectu
 
 ### JetBrain Coders
 
-**07 / SIH 2025 — TEAM PROJECT**
+<sub>07 / SIH 2025 — TEAM PROJECT</sub>
 
-A career education and advisory platform developed as part of a team shortlisted in the internal hackathon process.
+A career education and advisory platform developed by a team shortlisted in the internal hackathon process.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,supabase" height="36"/>
 
@@ -275,11 +281,11 @@ A career education and advisory platform developed as part of a team shortlisted
 
 ### Employee Onboarding Automation
 
-**08 / BUSINESS AUTOMATION**
+<sub>08 / BUSINESS AUTOMATION</sub>
 
-An automated employee onboarding workflow designed for welcome messages and notification emails.
+An automated employee onboarding workflow for welcome messages and notification emails.
 
-**Technologies**
+**Technology Stack**
 
 <img src="https://skillicons.dev/icons?i=n8n,docker" height="36"/>
 
@@ -297,7 +303,7 @@ An automated employee onboarding workflow designed for welcome messages and noti
 </tr>
 </table>
 
-### Cloud, Automation & AI Projects
+### CLOUD, AI & AUTOMATION PROJECTS
 
 | Project | Engineering Area | Repository |
 |---|---|---|
@@ -310,9 +316,9 @@ An automated employee onboarding workflow designed for welcome messages and noti
 
 ---
 
-## 04 — Technology Ecosystem
+## 04 / TECHNOLOGY ECOSYSTEM
 
-Technologies I've used across projects and technical experiments.
+Technologies used across projects, application development and engineering experiments.
 
 ### Programming Languages
 
@@ -320,7 +326,7 @@ Technologies I've used across projects and technical experiments.
 <img src="https://skillicons.dev/icons?i=python,ts,js,java,dart,php,html,css"/>
 </p>
 
-### Frontend & Mobile Development
+### Frontend & Mobile
 
 <p>
 <img src="https://skillicons.dev/icons?i=nextjs,react,flutter,tailwind,bootstrap"/>
@@ -352,41 +358,43 @@ Technologies I've used across projects and technical experiments.
 
 ---
 
-## 05 — Currently Exploring
+## 05 / CURRENTLY EXPLORING
 
-Technologies and concepts I'm actively exploring to strengthen my engineering foundation.
+Areas I'm actively learning to strengthen my engineering foundation.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Cloud & Infrastructure
+### CLOUD & INFRASTRUCTURE
 
 - AWS Architecture
 - EC2, S3, IAM and VPC
 - Docker and containerisation
 - Kubernetes fundamentals
-- Terraform and Infrastructure as Code
+- Terraform
+- Infrastructure as Code
 - CI/CD pipelines
 
 </td>
 <td width="50%" valign="top">
 
-### Agentic AI
+### AGENTIC AI
 
 - OpenAI APIs
-- Agents SDK
+- Responses API and Agents SDK
 - LangChain
 - LangGraph
-- Model Context Protocol (MCP)
-- Tool Calling and Orchestration
+- Model Context Protocol
+- Tool Calling
+- Multi-Agent Orchestration
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Data Engineering
+### DATA ENGINEERING
 
 - SQL and data modelling
 - ETL workflows
@@ -398,7 +406,7 @@ Technologies and concepts I'm actively exploring to strengthen my engineering fo
 </td>
 <td width="50%" valign="top">
 
-### Systems Engineering
+### SYSTEMS ENGINEERING
 
 - Data Structures and Algorithms
 - System Design
@@ -413,7 +421,7 @@ Technologies and concepts I'm actively exploring to strengthen my engineering fo
 
 ---
 
-## 06 — GitHub Developer Analytics
+## 06 / GITHUB DEVELOPER ANALYTICS
 
 <div align="center">
 
@@ -422,14 +430,14 @@ Technologies and concepts I'm actively exploring to strengthen my engineering fo
 <br/><br/>
 
 <a href="https://github.com/Aravindan-001?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 07 — GitHub Badges & Achievements
+## 07 / DEVELOPER ACHIEVEMENTS
 
 <div align="center">
 
@@ -461,9 +469,9 @@ Technologies and concepts I'm actively exploring to strengthen my engineering fo
 
 ---
 
-## 08 — Problem Solving
+## 08 / PROBLEM SOLVING
 
-Practising data structures and algorithms to improve logical thinking and programming fundamentals.
+Practising Data Structures and Algorithms to improve logical thinking, programming fundamentals and problem-solving skills.
 
 <div align="center">
 
@@ -481,7 +489,7 @@ Practising data structures and algorithms to improve logical thinking and progra
 
 ---
 
-## 09 — Contribution Activity
+## 09 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -491,13 +499,13 @@ Practising data structures and algorithms to improve logical thinking and progra
 
 ---
 
-## 10 — Certifications & Recognition
+## 10 / CERTIFICATIONS & RECOGNITION
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Certifications
+### CERTIFICATIONS
 
 - Neo4j Certified Professional
 - OpenAI — Responses API and Agents SDK Basics
@@ -505,7 +513,7 @@ Practising data structures and algorithms to improve logical thinking and progra
 </td>
 <td width="50%" valign="top">
 
-### Recognition
+### RECOGNITION
 
 - College R&D Cell — Top 50 Elite Students
 - SIH 2025 — Internal Hackathon Shortlisted Team
@@ -516,13 +524,15 @@ Practising data structures and algorithms to improve logical thinking and progra
 
 ---
 
-## 11 — Connect
+## 11 / CONNECT
 
 <div align="center">
 
-**Interested in engineering, intelligent systems and building meaningful technology?**
+### LET'S CONNECT & BUILD
 
-I'm always open to connecting with developers, learning from the community and exploring engineering ideas.
+Interested in engineering, intelligent systems and meaningful technology.
+
+Always open to connecting with developers, learning from the community and exchanging technical ideas.
 
 <br/>
 
@@ -538,6 +548,6 @@ I'm always open to connecting with developers, learning from the community and e
 
 <br/><br/>
 
-<sub>Learn continuously · Build consistently · Engineer thoughtfully</sub>
+<sub>LEARN CONTINUOUSLY · BUILD CONSISTENTLY · ENGINEER THOUGHTFULLY</sub>
 
 </div>
