@@ -1,109 +1,97 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,35:0F172A,70:164E63,100:0F766E&height=250&section=header&text=ARAVINDAN%20SINGARAM&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=AGENTIC%20AI%20%20%2F%2F%20%20CLOUD%20ENGINEERING%20%20%2F%2F%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=61&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,75:164E63,100:0F766E&height=245&section=header&text=ARAVINDAN%20SINGARAM&fontSize=42&fontColor=F8FAFC&fontAlignY=39&desc=AGENTIC%20AI%20%20%7C%20%20CLOUD%20ENGINEERING%20%20%7C%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=62&animation=fadeIn" width="100%" />
 
 <br/>
 
-# Aravindan Singaram
+### Engineering intelligent systems. Building for scale.
 
-### Software Engineering · Intelligent Systems · Cloud Infrastructure
-
-*Building practical software. Exploring intelligent systems. Understanding engineering at scale.*
+B.Tech Information Technology · NPR College of Engineering and Technology · 2024–2028
 
 <br/>
 
 <a href="https://github.com/Aravindan-001">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="https://github.com/Aravindan-001?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-0F766E?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Explore-Projects-0F766E?style=for-the-badge&logo=github" />
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Aravindan-001&style=flat-square&color=0F766E&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## `01` — ENGINEERING IDENTITY
+## 01 / ENGINEERING PROFILE
 
-I'm a **B.Tech Information Technology student (2024–2028)** at NPR College of Engineering and Technology.
+I'm a B.Tech Information Technology student interested in building practical software systems and understanding the engineering behind them.
 
-My interests are centered around designing and developing software systems, understanding backend architecture, exploring AI-powered workflows, and learning cloud infrastructure.
-
-### Engineering interests
+My primary engineering interests:
 
 | Domain | Focus |
 |---|---|
-| Agentic AI | AI agents, tool integration, intelligent workflows |
-| Cloud Engineering | AWS, infrastructure, containers, deployment |
-| Backend Systems | API design, databases, scalable services |
-| Data Engineering | ETL, data pipelines, data processing |
-| System Design | Distributed systems, architecture, microservices |
+| **Agentic AI** | AI agents, tool integration, intelligent workflows |
+| **Cloud Engineering** | AWS, infrastructure, containers and deployment |
+| **Backend Systems** | API design, databases and scalable services |
+| **Data Engineering** | ETL, data processing and pipelines |
+| **System Design** | Distributed systems, microservices and architecture |
 
-I value practical implementation, engineering fundamentals, clean architecture, and continuous learning.
+I focus on practical implementation, engineering fundamentals, problem-solving and continuous learning.
 
 ---
 
-## `02` — FEATURED ENGINEERING WORK
+## 02 / FLAGSHIP ENGINEERING PROJECTS
 
 <div align="center">
 
-### SELECTED PROJECTS
-
-*Four projects representing different engineering domains.*
+*Selected projects across mobile applications, backend engineering, institutional technology and AI.*
 
 </div>
 
-### 01. PYP — Pick Your Photographer
+### 01 — PYP | Pick Your Photographer
 
-<sub>DOMAIN / MOBILE APPLICATION ENGINEERING</sub>
+<sub>MOBILE APPLICATION ENGINEERING</sub>
 
 **Flutter · Dart · Supabase · PostgreSQL**
 
-A photographer discovery and booking application built around a mobile-first experience.
+A photography marketplace application focused on connecting clients with photographers.
 
-**Engineering highlights**
 - Cross-platform mobile application development.
 - Supabase backend integration.
 - PostgreSQL database workflows.
+- Photographer discovery and booking workflows.
 - Application architecture and feature implementation.
 
-[↗ Explore Repository](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
+[View Repository →](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
 
 ---
 
-### 02. iCore ESS
+### 02 — iCore ESS
 
-<sub>DOMAIN / ENTERPRISE APPLICATION ENGINEERING</sub>
+<sub>EMPLOYEE SELF-SERVICE APPLICATION</sub>
 
 **Flutter · Python · FastAPI · PostgreSQL**
 
-An employee self-service application involving mobile application development and backend integration.
+An employee self-service application exploring mobile and backend system integration.
 
-**Engineering highlights**
 - Flutter application development.
 - FastAPI backend services.
 - PostgreSQL data management.
 - Client-server integration.
 - API-driven application architecture.
 
-[↗ Explore Repository](https://github.com/Aravindan-001/icore-ess)
+[View Repository →](https://github.com/Aravindan-001/icore-ess)
 
 ---
 
-### 03. NIC Elite
+### 03 — NIC Elite
 
-<sub>DOMAIN / INSTITUTIONAL TECHNOLOGY</sub>
+<sub>INSTITUTIONAL TECHNOLOGY · R&D PROJECT</sub>
 
 **Flutter · Python · FastAPI · PostgreSQL**
 
-A college R&D project exploring mobile application development and backend services.
+A college R&D project involving mobile application development and backend services.
 
-**Engineering highlights**
 - Flutter-based application.
 - Python backend development.
 - REST API integration.
@@ -111,44 +99,43 @@ A college R&D project exploring mobile application development and backend servi
 
 ---
 
-### 04. CIT2026 — PerceptionIQ
+### 04 — CIT2026 | PerceptionIQ
 
-<sub>DOMAIN / AI & BRAND PERCEPTION INTELLIGENCE</sub>
+<sub>AI-POWERED BRAND PERCEPTION INTELLIGENCE</sub>
 
 **Python · FastAPI · PostgreSQL · Google Gemini**
 
-An AI-assisted platform exploring brand perception through social content, memes, images, and conversations.
+An AI-assisted platform exploring brand perception through social content, memes, images and conversations.
 
-**Engineering highlights**
 - Brand and topic analysis workflows.
 - Sentiment and sarcasm analysis.
 - OCR and visual-context analysis.
-- Gemini AI integration.
+- Google Gemini AI integration.
 - FastAPI backend architecture.
 - SQLAlchemy and Alembic database workflows.
 
-[↗ Explore Repository](https://github.com/Aravindan-001/CIT2026)
+[View Repository →](https://github.com/Aravindan-001/CIT2026)
 
 ---
 
-## `03` — ADDITIONAL PROJECTS
+## 03 / ADDITIONAL PROJECTS
 
 | Project | Engineering Area | Repository |
 |---|---|---|
-| Nexora Labs | Digital Product Development | [Source](https://github.com/Aravindan-001/nexora-website) |
-| AI Legal Documentation Assistant | AI Applications | [Source](https://github.com/Aravindan-001/AI_Powered_Legal_Documentation_Assistant) |
-| JetBrain Coders | SIH 2025 · Education Technology | [Source](https://github.com/Aravindan-001/JetBrain-Coders) |
-| Employee Onboarding Automation | Workflow Automation | [Source](https://github.com/Aravindan-001/Employee-Onboarding-Automation-with-Welcome-and-notification-Emails) |
-| Cloud & DevOps Platform | Cloud Engineering | [Source](https://github.com/Aravindan-001/cloud-devops-platform) |
-| Daily Tech Intelligence | Automated Workflows | [Source](https://github.com/Aravindan-001/daily-tech-intelligence-n8n) |
-| Market Research Business Case Generator | AI Research | [Source](https://github.com/Aravindan-001/Market-Research-Business-Case-Generator-with-GPT-4o-Perplexity-Claude) |
-| Autonomous Case Study Generator | AI Automation | [Source](https://github.com/Aravindan-001/Autonomous-Case-Study-Generator-with-Google-Docs-Integration) |
-| Cryptocurrency Intelligence Assistant | Financial Data Analysis | [Source](https://github.com/Aravindan-001/Cryptocurrency-Financial-Intelligence-Analysis-Assistant) |
-| Indian Stock Market Intelligence Assistant | Financial Data Analysis | [Source](https://github.com/Aravindan-001/Indian-Stock-Market-Financial-Intelligence-Assistant) |
+| Nexora Labs | Digital Product Development | [GitHub](https://github.com/Aravindan-001/nexora-website) |
+| AI Legal Documentation Assistant | AI Applications | [GitHub](https://github.com/Aravindan-001/AI_Powered_Legal_Documentation_Assistant) |
+| JetBrain Coders | SIH 2025 · Education Technology | [GitHub](https://github.com/Aravindan-001/JetBrain-Coders) |
+| Employee Onboarding Automation | Workflow Automation | [GitHub](https://github.com/Aravindan-001/Employee-Onboarding-Automation-with-Welcome-and-notification-Emails) |
+| Cloud & DevOps Platform | Cloud Engineering | [GitHub](https://github.com/Aravindan-001/cloud-devops-platform) |
+| Daily Tech Intelligence | Automated Workflows | [GitHub](https://github.com/Aravindan-001/daily-tech-intelligence-n8n) |
+| Market Research Business Case Generator | AI Research | [GitHub](https://github.com/Aravindan-001/Market-Research-Business-Case-Generator-with-GPT-4o-Perplexity-Claude) |
+| Autonomous Case Study Generator | AI Automation | [GitHub](https://github.com/Aravindan-001/Autonomous-Case-Study-Generator-with-Google-Docs-Integration) |
+| Cryptocurrency Intelligence Assistant | Financial Analysis | [GitHub](https://github.com/Aravindan-001/Cryptocurrency-Financial-Intelligence-Analysis-Assistant) |
+| Indian Stock Market Intelligence Assistant | Financial Analysis | [GitHub](https://github.com/Aravindan-001/Indian-Stock-Market-Financial-Intelligence-Assistant) |
 
 ---
 
-## `04` — TECHNOLOGY ECOSYSTEM
+## 04 / TECHNOLOGY ECOSYSTEM
 
 <div align="center">
 
@@ -182,7 +169,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 <br/><br/>
 
-### DEVELOPMENT TOOLS
+### DEVELOPER TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
 
@@ -190,12 +177,12 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## `05` — CURRENT ENGINEERING FOCUS
+## 05 / CURRENT ENGINEERING FOCUS
 
 <details>
 <summary><b>Cloud & Infrastructure Engineering</b></summary>
 
-- AWS fundamentals and cloud architecture
+- AWS and cloud architecture
 - Docker and containerization
 - Kubernetes orchestration
 - Terraform and infrastructure as code
@@ -210,7 +197,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 - Model Context Protocol (MCP)
 - AI agent workflows
 - Tool integration and orchestration
-- Automated systems
+- Intelligent automation systems
 
 </details>
 
@@ -238,7 +225,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## `06` — CERTIFICATIONS & RECOGNITION
+## 06 / CERTIFICATIONS & RECOGNITION
 
 <div align="center">
 
@@ -256,7 +243,7 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## `07` — GITHUB ENGINEERING ANALYTICS
+## 07 / GITHUB ANALYTICS
 
 <div align="center">
 
@@ -266,47 +253,80 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 ---
 
-## `08` — CONTRIBUTION HISTORY
+## 08 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="GitHub Contribution Visualization" />
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
 ---
 
-## `09` — GITHUB ACHIEVEMENTS
+## 09 / GITHUB TROPHY COLLECTION
 
 <div align="center">
 
-### TROPHY COLLECTION
-
-<img src="https://img.shields.io/badge/ACHIEVEMENT-MASTER%20POLYGLOT-9B1C31?style=for-the-badge&logo=github&logoColor=white" />
-
-<img src="https://img.shields.io/badge/ACHIEVEMENT-GREAT%20DEVELOPER-3730A3?style=for-the-badge&logo=github&logoColor=white" />
-
-<img src="https://img.shields.io/badge/ACHIEVEMENT-GREAT%20MANAGER-4338CA?style=for-the-badge&logo=github&logoColor=white" />
-
-<img src="https://img.shields.io/badge/ACHIEVEMENT-FORKER-0369A1?style=for-the-badge&logo=github&logoColor=white" />
-
-<img src="https://img.shields.io/badge/ACHIEVEMENT-STARGAZER-075985?style=for-the-badge&logo=github&logoColor=white" />
-
-<img src="https://img.shields.io/badge/ACHIEVEMENT-CONTRIBUTOR-0F766E?style=for-the-badge&logo=github&logoColor=white" />
-
-<br/><br/>
-
-<a href="https://gitshine.in/">
-
-<img src="https://img.shields.io/badge/GITSHINE-6%20ACHIEVEMENTS%20EARNED-0F766E?style=for-the-badge&logo=github&logoColor=white" />
-
-</a>
+<img src="https://github-profile-trophy.vercel.app/?username=Aravindan-001&theme=algolia&no-frame=true&no-bg=true&column=3&margin-w=10&margin-h=10" alt="GitHub Trophy Collection" />
 
 </div>
 
 ---
 
-## `10` — PROBLEM SOLVING
+## 10 / GITSHINE TROPHY COLLECTION
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h1>🏆</h1>
+<b>MASTER POLYGLOT</b>
+<br/>
+<sub>GitShine Achievement</sub>
+</td>
+<td align="center" width="33%">
+<h1>🏆</h1>
+<b>GREAT DEVELOPER</b>
+<br/>
+<sub>GitShine Achievement</sub>
+</td>
+<td align="center" width="33%">
+<h1>🏆</h1>
+<b>GREAT MANAGER</b>
+<br/>
+<sub>GitShine Achievement</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<h1>🏆</h1>
+<b>FORKER</b>
+<br/>
+<sub>GitShine Achievement</sub>
+</td>
+<td align="center" width="33%">
+<h1>🏆</h1>
+<b>STARGAZER</b>
+<br/>
+<sub>GitShine Achievement</sub>
+</td>
+<td align="center" width="33%">
+<h1>🏆</h1>
+<b>CONTRIBUTOR</b>
+<br/>
+<sub>GitShine Achievement</sub>
+</td>
+</tr>
+</table>
+
+<a href="https://gitshine.in/">Explore GitShine →</a>
+
+</div>
+
+---
+
+## 11 / PROBLEM SOLVING
 
 <div align="center">
 
@@ -322,12 +342,12 @@ An AI-assisted platform exploring brand perception through social content, memes
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,50:0F172A,100:020617&height=130&section=footer&text=BUILD%20%20%E2%80%A2%20%20EXPERIMENT%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=17&fontColor=F8FAFC&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:0F172A,100:020617&height=115&section=footer&text=BUILD%20%20%E2%80%A2%20%20EXPERIMENT%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=16&fontColor=F8FAFC&fontAlignY=55" width="100%" />
 
 ### Learning by building. Growing through engineering.
 
 **Aravindan Singaram**
 
-[GitHub](https://github.com/Aravindan-001)
+[GitHub Profile](https://github.com/Aravindan-001)
 
 </div>
