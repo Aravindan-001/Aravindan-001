@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ECFEFF,40:CCFBF1,100:DBEAFE&height=230&section=header&text=ARAVINDAN%20SINGARAM&fontSize=46&fontColor=134E4A&fontAlignY=38&desc=ENGINEERING%20SCALABLE%20SYSTEMS%20%7C%20EXPLORING%20INTELLIGENT%20TECHNOLOGIES&descAlignY=62&descSize=13" width="100%"/>
 
@@ -428,7 +427,41 @@ Technologies and concepts I'm exploring to expand my engineering foundation.
 
 ---
 
-## 07 — Problem Solving
+## 07 — GitHub Badges & Achievements
+
+<div align="center">
+
+### GitShine Developer Badges
+
+**6 of 13 badges earned**
+
+<img src="https://gitshine.com/badges/Aravindan-001" alt="Aravindan-001 GitHub Badges" width="100%"/>
+
+<br/>
+
+<a href="https://gitshine.com/stats/Aravindan-001#badges">
+<img src="https://img.shields.io/badge/VIEW_ALL_BADGES-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### GitHub Achievements
+
+<a href="https://gitshine.com/achievements/Aravindan-001">
+<img src="https://gitshine.com/card/Aravindan-001?layout=achievements" width="100%" alt="Aravindan-001 GitHub Achievements"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Aravindan-001?tab=achievements">
+<img src="https://img.shields.io/badge/VIEW_OFFICIAL_GITHUB_ACHIEVEMENTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 08 — Problem Solving
 
 <div align="center">
 
@@ -446,7 +479,7 @@ Technologies and concepts I'm exploring to expand my engineering foundation.
 
 ---
 
-## 08 — Contribution Activity
+## 09 — Contribution Activity
 
 <div align="center">
 
@@ -456,7 +489,7 @@ Technologies and concepts I'm exploring to expand my engineering foundation.
 
 ---
 
-## 09 — Certifications & Recognition
+## 10 — Certifications & Recognition
 
 <table>
 <tr>
@@ -481,7 +514,7 @@ Technologies and concepts I'm exploring to expand my engineering foundation.
 
 ---
 
-## 10 — Connect
+## 11 — Connect
 
 <div align="center">
 
