@@ -157,9 +157,17 @@ A college R&D initiative involving mobile application development and backend AP
 
 <img src="./metrics-contributions.svg" width="100%" alt="Contribution Calendar" />
 
+### Contribution Streak
+
+<img src="./metrics-streak.svg" width="100%" alt="GitHub Contribution Streak" />
+
 ### Coding Habits
 
 <img src="./metrics-habits.svg" width="100%" alt="Coding Habits" />
+
+### Language Distribution
+
+<img src="./metrics-languages.svg" width="100%" alt="Programming Language Distribution" />
 
 ### Projects Dashboard
 
