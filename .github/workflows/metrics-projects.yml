@@ -29,5 +29,5 @@ jobs:
           config_display: large
           config_padding: 8
           plugin_repositories: yes
-          plugin_repositories_featured: Aravindan-001/Nexora-Labs
+          plugin_repositories_featured: Aravindan-001/CIT2026
           plugin_repositories_order: featured, pinned, starred, random
