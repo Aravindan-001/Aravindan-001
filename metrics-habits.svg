@@ -5,7 +5,7 @@
 <text x="820" y="40" fill="#3fb950" font-size="12" font-weight="bold" font-family="Arial, sans-serif">Aravindan-001</text>
 <rect x="28" y="90" width="280" height="88" rx="9" fill="#161b22"/>
 <text x="46" y="119" fill="#8b949e" font-size="11" font-weight="bold" font-family="Arial, sans-serif">PUSH EVENTS</text>
-<text x="46" y="153" fill="#3fb950" font-size="27" font-weight="bold" font-family="Arial, sans-serif">48</text>
+<text x="46" y="153" fill="#3fb950" font-size="27" font-weight="bold" font-family="Arial, sans-serif">50</text>
 <rect x="340" y="90" width="280" height="88" rx="9" fill="#161b22"/>
 <text x="358" y="119" fill="#8b949e" font-size="11" font-weight="bold" font-family="Arial, sans-serif">VALID COMMITS</text>
 <text x="358" y="153" fill="#3fb950" font-size="27" font-weight="bold" font-family="Arial, sans-serif">0</text>
@@ -40,7 +40,7 @@
 <text x="736.5" y="332" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Arial">15</text>
 <rect x="775" y="245" width="43" height="65" rx="4" fill="#3fb950"/>
 <text x="796.5" y="332" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Arial">16</text>
-<rect x="835" y="303" width="43" height="7" rx="4" fill="#3fb950"/>
+<rect x="835" y="295" width="43" height="15" rx="4" fill="#3fb950"/>
 <text x="856.5" y="332" text-anchor="middle" fill="#8b949e" font-size="10" font-family="Arial">17</text>
 <rect x="28" y="373" width="440" height="160" rx="9" fill="#161b22"/>
 <text x="48" y="401" fill="#e6edf3" font-size="13" font-weight="bold" font-family="Arial, sans-serif">ACTIVITY BY HOUR (IST)</text>
@@ -70,7 +70,7 @@
 <rect x="205" y="463" width="23" height="23" rx="4" fill="#30363d"/>
 <rect x="236" y="463" width="23" height="23" rx="4" fill="#3fb950"/>
 <text x="247" y="499" text-anchor="middle" fill="#8b949e" font-size="9" font-family="Arial">18</text>
-<rect x="267" y="463" width="23" height="23" rx="4" fill="#2ea043"/>
+<rect x="267" y="463" width="23" height="23" rx="4" fill="#3fb950"/>
 <rect x="298" y="463" width="23" height="23" rx="4" fill="#2ea043"/>
 <rect x="329" y="463" width="23" height="23" rx="4" fill="#3fb950"/>
 <text x="340" y="499" text-anchor="middle" fill="#8b949e" font-size="9" font-family="Arial">21</text>
@@ -92,8 +92,8 @@
 <text x="798" y="463" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, sans-serif">17</text>
 <text x="512" y="477" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, sans-serif">Thu</text>
 <rect x="558" y="467" width="220" height="8" rx="3" fill="#30363d"/>
-<rect x="558" y="467" width="25" height="8" rx="3" fill="#3fb950"/>
-<text x="798" y="477" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, sans-serif">2</text>
+<rect x="558" y="467" width="51" height="8" rx="3" fill="#3fb950"/>
+<text x="798" y="477" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, sans-serif">4</text>
 <text x="512" y="491" fill="#8b949e" font-size="10" font-weight="normal" font-family="Arial, sans-serif">Fri</text>
 <rect x="558" y="481" width="220" height="8" rx="3" fill="#30363d"/>
 <text x="798" y="491" fill="#e6edf3" font-size="10" font-weight="normal" font-family="Arial, sans-serif">0</text>
