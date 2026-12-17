@@ -17,19 +17,29 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Coding Habits Metrics
-        uses: lowlighter/metrics@latest
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
-          user: Aravindan-001
-          template: classic
-          base: ""
-          filename: metrics-habits.svg
-          config_timezone: Asia/Kolkata
-          config_display: large
-          config_padding: 8
-          plugin_habits: yes
-          plugin_habits_from: 100
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
+          python-version: "3.12"
+
+      - name: Generate Coding Habits SVG
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/generate_habits.py
+
+      - name: Commit updated habits SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add metrics-habits.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update coding habits metrics"
+            git push
+          else
+            echo "No changes to metrics-habits.svg"
+          fi
