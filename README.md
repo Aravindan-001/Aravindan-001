@@ -1,107 +1,105 @@
- <div align="center">
-
 # ARAVINDAN SINGARAM
+
+<div align="center">
 
 ### CLOUD ENGINEERING · AGENTIC AI · BACKEND SYSTEMS
 
 Building scalable applications, intelligent systems and reliable backend infrastructure.
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=for-the-badge&logo=github)](https://github.com/Aravindan-001)
-[![LeetCode](https://img.shields.io/badge/LeetCode-N9QOCkH6hI-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/N9QOCkH6hI/)
+[![GitHub](https://img.shields.io/badge/GitHub-Aravindan--001-181717?style=flat-square&logo=github)](https://github.com/Aravindan-001)
+[![LeetCode](https://img.shields.io/badge/LeetCode-N9QOCkH6hI-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/N9QOCkH6hI/)
 
 </div>
 
 ---
 
-## ABOUT
+## 01 / ABOUT
 
 I'm an Information Technology undergraduate at **NPR College of Engineering and Technology (2024–2028)**, interested in engineering scalable software systems and intelligent applications.
 
-My engineering interests include:
+My engineering interests span:
 
-- Cloud infrastructure and DevOps.
-- Backend engineering and API architecture.
-- Agentic AI and intelligent automation.
-- Data engineering and database systems.
-- Distributed systems, system design and DSA.
+- Cloud infrastructure and DevOps
+- Backend engineering and API architecture
+- Agentic AI and intelligent automation
+- Data engineering and database systems
+- Distributed systems, system design and DSA
 
 I focus on understanding engineering fundamentals and building practical software solutions.
 
 ---
 
-## FEATURED PROJECTS
+## 02 / SELECTED PROJECTS
 
-### 01. PerceptionIQ — CIT2026
+### 01 — PerceptionIQ
 
 **Brand Perception Intelligence Platform**
 
-`Python` · `FastAPI` · `PostgreSQL` · `Google Gemini`
+`Python` `FastAPI` `PostgreSQL` `Google Gemini`
 
-[**Explore Repository →**](https://github.com/Aravindan-001/CIT2026)
+[Explore Repository →](https://github.com/Aravindan-001/CIT2026)
 
 A platform designed to analyze brand perception through digital content and conversations.
 
-- Sentiment and sarcasm analysis.
-- Image and meme context understanding.
-- OCR-based text extraction.
-- Gemini-powered analysis.
-- Structured backend and database management.
+- Sentiment and sarcasm analysis
+- Image and meme context understanding
+- OCR-based text extraction
+- Gemini-powered analysis
+- Structured backend and database management
 
-### 02. PYP — Pick Your Photographer
+### 02 — PYP | Pick Your Photographer
 
 **Photographer Discovery & Booking Application**
 
-`Flutter` · `Dart` · `Supabase` · `PostgreSQL`
+`Flutter` `Dart` `Supabase` `PostgreSQL`
 
-[**Explore Repository →**](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
+[Explore Repository →](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
 
 A mobile application focused on connecting customers with photographers through discovery and booking workflows.
 
-- Flutter mobile application.
-- Supabase backend integration.
-- PostgreSQL data management.
+- Flutter mobile application
+- Supabase backend integration
+- PostgreSQL data management
 
-### 03. iCore ESS
+### 03 — iCore ESS
 
 **Employee Self-Service Application**
 
-`Flutter` · `Python` · `FastAPI` · `PostgreSQL`
+`Flutter` `Python` `FastAPI` `PostgreSQL`
 
-[**Explore Repository →**](https://github.com/Aravindan-001/icore-ess)
+[Explore Repository →](https://github.com/Aravindan-001/icore-ess)
 
 An employee self-service application with a mobile interface and API-driven backend.
 
-- Flutter application.
-- FastAPI backend services.
-- PostgreSQL integration.
+- Flutter application
+- FastAPI backend services
+- PostgreSQL integration
 
-### 04. NIC Elite
+### 04 — NIC Elite
 
 **College R&D Project**
 
-`Flutter` · `FastAPI` · `PostgreSQL`
+`Flutter` `FastAPI` `PostgreSQL`
 
 A college R&D initiative involving mobile application development and backend API integration.
 
 ---
 
-## TECHNOLOGY STACK
+## 03 / TECHNOLOGY ECOSYSTEM
 
 ### Programming Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,dart,php&theme=dark&perline=6" alt="Python, TypeScript, JavaScript, Java, Dart and PHP" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,dart,php&theme=dark&perline=6" alt="Programming languages" />
 
 </div>
 
-### Frontend & Mobile Development
+### Frontend & Mobile
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,flutter,html,css,tailwind&theme=dark&perline=6" alt="Next.js, React, Flutter, HTML, CSS and Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,flutter,html,css,tailwind&theme=dark&perline=6" alt="Frontend and mobile technologies" />
 
 </div>
 
@@ -109,7 +107,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel&theme=dark&perline=4" alt="Node.js, Express, FastAPI and Laravel" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel&theme=dark&perline=4" alt="Backend technologies" />
 
 </div>
 
@@ -117,7 +115,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark&perline=5" alt="PostgreSQL, MySQL, MongoDB, Redis and Supabase" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&theme=dark&perline=5" alt="Database technologies" />
 
 </div>
 
@@ -125,7 +123,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,git,github&theme=dark&perline=8" alt="AWS, Docker, Kubernetes, Terraform, Linux, Nginx, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,git,github&theme=dark&perline=8" alt="Cloud and DevOps technologies" />
 
 </div>
 
@@ -133,7 +131,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=openai,py,git&theme=dark&perline=3" alt="AI and development tools" />
+<img src="https://skillicons.dev/icons?i=openai,python&theme=dark&perline=4" alt="AI and Python tools" />
 
 </div>
 
@@ -141,7 +139,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 ---
 
-## ENGINEERING ACTIVITY
+## 04 / ENGINEERING ACTIVITY
 
 ### GitHub Trophies
 
@@ -177,7 +175,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 ---
 
-## LEETCODE — PROBLEM SOLVING
+## 05 / PROBLEM SOLVING
 
 Practicing Data Structures and Algorithms to strengthen problem-solving ability and programming fundamentals.
 
@@ -185,19 +183,17 @@ Practicing Data Structures and Algorithms to strengthen problem-solving ability 
 
 <a href="https://leetcode.com/u/N9QOCkH6hI/">
 
-<img src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Ubuntu&ext=heatmap" width="100%" alt="Aravindan's LeetCode Statistics" />
+<img src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Ubuntu&ext=heatmap" width="100%" alt="LeetCode Statistics" />
 
 </a>
 
-<br/>
-
-[**Visit My LeetCode Profile →**](https://leetcode.com/u/N9QOCkH6hI/)
+[Visit LeetCode Profile →](https://leetcode.com/u/N9QOCkH6hI/)
 
 </div>
 
 ---
 
-## GITSHINE ACHIEVEMENTS
+## 06 / GITSHINE ACHIEVEMENTS
 
 <div align="center">
 
@@ -207,27 +203,27 @@ Practicing Data Structures and Algorithms to strengthen problem-solving ability 
 
 </a>
 
-[View GitShine Profile](https://gitshine.com/stats/Aravindan-001)
+[View GitShine Profile →](https://gitshine.com/stats/Aravindan-001)
 
 </div>
 
 ---
 
-## CERTIFICATIONS
+## 07 / CERTIFICATIONS
 
 - **Neo4j Certified Professional**
 - **OpenAI — Responses API and Agents SDK Basics**
 
 ---
 
-## RECOGNITION
+## 08 / RECOGNITION
 
 - Selected among the College R&D Cell Top 50 Elite Students.
 - SIH 2025 Internal Hackathon — Shortlisted Team.
 
 ---
 
-## CURRENT ENGINEERING FOCUS
+## 09 / CURRENT ENGINEERING FOCUS
 
 | Domain | Focus Areas |
 |---|---|
