@@ -131,7 +131,7 @@ A college R&D initiative involving mobile application development and backend AP
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=openai,python&theme=dark&perline=4" alt="AI and Python tools" />
+<img src="https://skillicons.dev/icons?i=openai&theme=dark&perline=4" alt="AI tools" />
 
 </div>
 
@@ -217,30 +217,68 @@ Practicing Data Structures and Algorithms to strengthen problem-solving ability 
 
 ---
 
-## 07 / CERTIFICATIONS
+## 07 / CERTIFICATIONS & PROFESSIONAL LEARNING
 
-- **Neo4j Certified Professional**
-- **OpenAI — Responses API and Agents SDK Basics**
+### AWS Cloud Practitioner Essentials
+
+**AWS Skill Builder** · Course Completion Certificate
+
+`13 Hours` `Completed: December 17, 2026`
+
+[View AWS Course →](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
+
+**Certificate ID:** `7bc08074-e1f4-40be-a436-7217776d5df2`
+
+**Knowledge Areas:**
+
+- Cloud Computing Fundamentals & AWS Global Infrastructure
+- Compute Services: Amazon EC2 and AWS Lambda
+- Networking: Amazon VPC and connectivity
+- Storage: Amazon S3 and EBS
+- Databases: Amazon RDS and DynamoDB
+- AWS Security, IAM and Shared Responsibility Model
+- Monitoring: Amazon CloudWatch and AWS CloudTrail
+- Pricing, Cost Optimization and Governance
+- Cloud Migration Fundamentals
+- AWS Well-Architected Framework
+
+### Neo4j Certified Professional
+
+**Neo4j**
+
+[Neo4j Certification →](https://neo4j.com/)
+
+### Responses API and Agents SDK Basics
+
+**OpenAI**
+
+Completed the learning module covering Responses API and Agents SDK fundamentals.
+
+[OpenAI Developer Platform →](https://platform.openai.com/)
 
 ---
 
-## 08 / RECOGNITION
-
-- Selected among the College R&D Cell Top 50 Elite Students.
-- SIH 2025 Internal Hackathon — Shortlisted Team.
-
----
-
-## 09 / CURRENT ENGINEERING FOCUS
+## 08 / TECHNICAL KNOWLEDGE AREAS
 
 | Domain | Focus Areas |
 |---|---|
-| Cloud Engineering | AWS, Docker, Kubernetes, Terraform |
+| Cloud Engineering | AWS, EC2, S3, VPC, IAM |
+| Cloud Infrastructure | Docker, Kubernetes, Terraform, Linux |
 | Agentic AI | LangGraph, MCP, AI Agents, Tool Calling |
-| Backend Systems | API Design, PostgreSQL, Redis |
+| Backend Systems | API Design, FastAPI, Node.js |
+| Databases | PostgreSQL, MySQL, MongoDB, Redis |
 | Data Engineering | SQL, ETL, Data Pipelines |
 | System Design | Distributed Systems, Scalability |
 | Problem Solving | DSA, Algorithms |
+
+*Course knowledge areas represent learning coverage, not independently verified hands-on proficiency in every AWS service.*
+
+---
+
+## 09 / RECOGNITION
+
+- Selected among the College R&D Cell Top 50 Elite Students.
+- SIH 2025 Internal Hackathon — Shortlisted Team.
 
 ---
 
