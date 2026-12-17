@@ -1,4 +1,3 @@
-
 name: Generate GitHub Trophies
 
 on:
@@ -20,7 +19,7 @@ jobs:
       - name: Generate trophy SVG
         uses: soulteary/github-profile-trophy-action@v1
         with:
-          options: 'username=Aravindan-001&theme=tokyonight&column=3&row=3&margin-w=12&margin-h=12&no-frame=true&no-bg=true'
+          options: 'username=Aravindan-001&theme=tokyonight&column=9&row=1&margin-w=5&margin-h=5&no-frame=true&no-bg=true'
           path: profile/trophy.svg
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
