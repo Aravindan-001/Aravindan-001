@@ -1,18 +1,16 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,100:164E63&height=220&section=header&text=ARAVINDAN%20SINGARAM&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,100:164E63&height=220&section=header&text=ARAVINDAN%20SINGARAM&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=BACKEND%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20CLOUD%20ENGINEERING&descSize=13&descAlignY=60" width="100%" />
 
 <br/>
 
-<strong>Building software systems. Exploring intelligent automation. Learning engineering at scale.</strong>
+**Building software systems. Exploring intelligent automation. Learning engineering at scale.**
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/Aravindan-001">GitHub</a> ·
-<a href="https://github.com/Aravindan-001?tab=repositories">Repositories</a> ·
-<a href="https://leetcode.com/u/N9QOCkH6hI/">LeetCode</a>
+[GitHub](https://github.com/Aravindan-001) · [Repositories](https://github.com/Aravindan-001?tab=repositories) · [LeetCode](https://leetcode.com/u/N9QOCkH6hI/)
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Aravindan-001&style=flat-square&color=0F766E&label=PROFILE+VIEWS" />
 
@@ -24,19 +22,22 @@
 
 I'm a B.Tech Information Technology student (2024–2028) at NPR College of Engineering and Technology.
 
-My engineering interests focus on:
+My interests are centered around building software systems and exploring how modern applications are designed, developed, and operated.
 
-- Cloud Engineering and Infrastructure
+My primary engineering interests include:
+
+- Backend Engineering and API Development
 - Agentic AI and Intelligent Automation
-- Backend Engineering and API Design
-- Data Engineering and Distributed Systems
-- System Design and Problem Solving
+- Cloud Engineering and Infrastructure
+- Database Engineering and Data Systems
+- System Design and Distributed Systems
+- Full-Stack Application Development
 
-I enjoy learning by building practical applications, turning theoretical concepts into working implementations, and exploring how reliable software systems are designed and developed.
+I enjoy learning by building practical applications, moving beyond theoretical concepts, and understanding how different technologies work together in real-world systems.
 
 ---
 
-## 02 / Flagship Projects
+## 02 / Featured Projects
 
 ### SentinelOps
 
@@ -49,11 +50,11 @@ I enjoy learning by building practical applications, turning theoretical concept
 - Automated incident generation and incident lifecycle management.
 - Background job processing with job claiming and stale-job recovery.
 - Bounded retries and exponential backoff for failure handling.
-- PostgreSQL database relationships and transaction management.
-- Interactive dashboard for monitoring events and incidents.
-- Backend and frontend validation with automated tests.
+- PostgreSQL relationships and transaction management.
+- Interactive dashboard for monitoring events, incidents, severity, and activity.
+- Frontend-backend integration with automated testing.
 
-**Testing:**
+**Validation**
 - Backend: 66 tests passed.
 - Frontend: 48 tests passed.
 - ESLint: Passed.
@@ -61,6 +62,8 @@ I enjoy learning by building practical applications, turning theoretical concept
 - Next.js production build: Successful.
 
 [Explore Repository](https://github.com/Aravindan-001/SentinelOps)
+
+---
 
 ### CIT2026 — PerceptionIQ
 
@@ -76,6 +79,8 @@ I enjoy learning by building practical applications, turning theoretical concept
 
 [Explore Repository](https://github.com/Aravindan-001/CIT2026)
 
+---
+
 ### PYP — Pick Your Photographer
 
 **Photography Marketplace Application**
@@ -89,6 +94,8 @@ I enjoy learning by building practical applications, turning theoretical concept
 
 [Explore Repository](https://github.com/Aravindan-001/PYP-NEXORA-CLIENT)
 
+---
+
 ### iCore ESS
 
 **Employee Self-Service Application**
@@ -101,6 +108,8 @@ I enjoy learning by building practical applications, turning theoretical concept
 - Client-server communication.
 
 [Explore Repository](https://github.com/Aravindan-001/icore-ess)
+
+---
 
 ### NIC Elite
 
@@ -118,33 +127,65 @@ I enjoy learning by building practical applications, turning theoretical concept
 
 <div align="center">
 
-<p><strong>Languages</strong></p>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,dart,php" />
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,c,dart,php" />
 
 <br/><br/>
 
-<p><strong>Frontend & Mobile</strong></p>
+### Frontend & Mobile Development
+
 <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind" />
 
 <br/><br/>
 
-<p><strong>Backend & Frameworks</strong></p>
+### Backend & API Engineering
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel" />
 
 <br/><br/>
 
-<p><strong>Databases</strong></p>
+`REST APIs` `SQLAlchemy` `Alembic` `Pydantic`
+
+<br/><br/>
+
+### Databases & Data Technologies
+
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase" />
 
 <br/><br/>
 
-<p><strong>Cloud & DevOps</strong></p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,githubactions" />
+`pgvector` `Database Design` `Data Modeling`
 
 <br/><br/>
 
-<p><strong>Tools</strong></p>
+### AI & Agent Engineering
+
+<img src="https://skillicons.dev/icons?i=python" />
+
+<br/><br/>
+
+`LangChain` `LangGraph` `MCP` `OpenAI Responses API` `OpenAI Agents SDK` `Google Gemini` `Ollama`
+
+<br/><br/>
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions" />
+
+<br/><br/>
+
+`AWS S3` `Cloudflare` `Infrastructure` `Containerization`
+
+<br/><br/>
+
+### Testing & Development Tools
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+
+<br/><br/>
+
+`Pytest` `Vitest` `ESLint` `TypeScript` `Kiro` `Android Studio`
 
 </div>
 
@@ -152,22 +193,35 @@ I enjoy learning by building practical applications, turning theoretical concept
 
 ## 04 / Engineering Focus
 
-| Area | Current Learning |
+| Area | Focus |
 |---|---|
-| Cloud Engineering | AWS, Docker, Infrastructure |
-| Agentic AI | AI Agents, MCP, Tool Integration |
-| Backend Systems | FastAPI, Node.js, REST APIs |
-| Data Engineering | ETL, Data Pipelines |
-| System Design | Distributed Systems, Architecture |
+| Backend Engineering | FastAPI, Node.js, REST APIs, API Design |
+| Agentic AI | AI Agents, LangGraph, MCP, Tool Integration |
+| Cloud Engineering | AWS, Infrastructure, Cloud Fundamentals |
+| DevOps | Docker, Linux, CI/CD Fundamentals |
+| Database Engineering | PostgreSQL, MongoDB, Redis, Neo4j |
+| System Design | Application Architecture, Distributed Systems |
+| Data Engineering | Data Pipelines, ETL Fundamentals |
 | Problem Solving | Data Structures and Algorithms |
 
 ---
 
-## 05 / Certifications & Learning
+## 05 / Currently Exploring
+
+- Cloud infrastructure and AWS services.
+- Containerization and deployment workflows.
+- Agentic AI architectures and tool integration.
+- Model Context Protocol (MCP).
+- Backend architecture and distributed systems.
+- Application reliability and system design.
+
+---
+
+## 06 / Certifications & Learning
 
 ### AWS Cloud Practitioner Essentials
 
-- AWS Skill Builder
+- Platform: AWS Skill Builder
 - Completed: December 17, 2026
 - Learning duration: 13 hours
 - Certificate ID: `7bc08074-e1f4-40be-a436-7217776d5df2`
@@ -186,7 +240,7 @@ Completed learning module and skill check.
 
 ---
 
-## 06 / Recognition
+## 07 / Recognition
 
 - Selected among Top 50 Elite Students by College R&D Cell.
 - SIH Internal Hackathon — team shortlisted among 45 teams.
@@ -194,7 +248,7 @@ Completed learning module and skill check.
 
 ---
 
-## 07 / GitHub Engineering Analytics
+## 08 / GitHub Engineering Analytics
 
 <div align="center">
 
@@ -216,7 +270,7 @@ Completed learning module and skill check.
 
 ---
 
-## 08 / 3D Contribution Graph
+## 09 / 3D Contribution Graph
 
 <div align="center">
 
@@ -226,7 +280,7 @@ Completed learning module and skill check.
 
 ---
 
-## 09 / Problem Solving
+## 10 / Problem Solving
 
 <div align="center">
 
@@ -234,13 +288,13 @@ Completed learning module and skill check.
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/N9QOCkH6hI/">View LeetCode Profile</a>
+[View LeetCode Profile](https://leetcode.com/u/N9QOCkH6hI/)
 
 </div>
 
 ---
 
-## 10 / GitShine Achievements
+## 11 / GitShine Achievements
 
 <div align="center">
 
@@ -250,7 +304,7 @@ Completed learning module and skill check.
 
 <br/><br/>
 
-<a href="https://gitshine.com/stats/Aravindan-001">View GitShine Profile</a>
+[View GitShine Profile](https://gitshine.com/stats/Aravindan-001)
 
 </div>
 
@@ -260,6 +314,6 @@ Completed learning module and skill check.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:0F172A,100:020617&height=120&section=footer&text=BUILD%20%20%E2%80%A2%20%20LEARN%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=16&fontColor=F8FAFC&fontAlignY=55" width="100%" />
 
-<strong>Learning by building. Growing through engineering.</strong>
+**Learning by building. Growing through engineering.**
 
 </div>
