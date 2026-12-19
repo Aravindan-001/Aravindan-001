@@ -1,4 +1,4 @@
-# \<div align="center">
+ \<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,100:164E63&height=220&section=header&text=ARAVINDAN%20SINGARAM&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=60](https://capsule-render.vercel.app/api?type=rect\&color=0:020617,40:0F172A,100:164E63\&height=220\&section=header\&text=ARAVINDAN%20SINGARAM\&fontSize=40\&fontColor=F8FAFC\&fontAlignY=38\&desc=CLOUD%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20BACKEND%20SYSTEMS\&descSize=13\&descAlignY=60)" width="100%" />
 
