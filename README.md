@@ -1,16 +1,22 @@
- \<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,100:164E63&height=220&section=header&text=ARAVINDAN%20SINGARAM&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=60](https://capsule-render.vercel.app/api?type=rect\&color=0:020617,40:0F172A,100:164E63\&height=220\&section=header\&text=ARAVINDAN%20SINGARAM\&fontSize=40\&fontColor=F8FAFC\&fontAlignY=38\&desc=CLOUD%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20BACKEND%20SYSTEMS\&descSize=13\&descAlignY=60)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,40:0F172A,100:164E63&height=220&section=header&text=ARAVINDAN%20SINGARAM&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%20%2F%2F%20%20AGENTIC%20AI%20%20%2F%2F%20%20BACKEND%20SYSTEMS&descSize=13&descAlignY=60" width="100%" />
 
-\<br/>
+<br/>
 
-**Building software systems. Exploring intelligent automation. Learning engineering at scale.**
+<strong>Building software systems. Exploring intelligent automation. Learning engineering at scale.</strong>
 
-[GitHub](https://github.com/Aravindan-001) · [Repositories](https://github.com/Aravindan-001?tab=repositories) · [LeetCode](https://leetcode.com/u/N9QOCkH6hI/)
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=Aravindan-001&style=flat-square&color=0F766E&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Aravindan-001\&style=flat-square\&color=0F766E\&label=PROFILE+VIEWS)" />
+<a href="https://github.com/Aravindan-001">GitHub</a> ·
+<a href="https://github.com/Aravindan-001?tab=repositories">Repositories</a> ·
+<a href="https://leetcode.com/u/N9QOCkH6hI/">LeetCode</a>
 
-\</div>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Aravindan-001&style=flat-square&color=0F766E&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
 
@@ -47,7 +53,12 @@ I enjoy learning by building practical applications, turning theoretical concept
 - Interactive dashboard for monitoring events and incidents.
 - Backend and frontend validation with automated tests.
 
-**Testing:** 66 backend tests and 48 frontend tests passed.
+**Testing:**
+- Backend: 66 tests passed.
+- Frontend: 48 tests passed.
+- ESLint: Passed.
+- TypeScript: Passed.
+- Next.js production build: Successful.
 
 [Explore Repository](https://github.com/Aravindan-001/SentinelOps)
 
@@ -105,62 +116,56 @@ I enjoy learning by building practical applications, turning theoretical concept
 
 ## 03 / Technology Stack
 
-\<div align="center">
+<div align="center">
 
-**Languages**
+<p><strong>Languages</strong></p>
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,dart,php" />
 
-\<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,java,dart,php](https://skillicons.dev/icons?i=python,typescript,javascript,java,dart,php)" />
+<br/><br/>
 
-\<br/>\<br/>
+<p><strong>Frontend & Mobile</strong></p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind" />
 
-**Frontend & Mobile**
+<br/><br/>
 
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind)" />
+<p><strong>Backend & Frameworks</strong></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel" />
 
-\<br/>\<br/>
+<br/><br/>
 
-**Backend & Frameworks**
+<p><strong>Databases</strong></p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase" />
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel](https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel)" />
+<br/><br/>
 
-\<br/>\<br/>
+<p><strong>Cloud & DevOps</strong></p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,githubactions" />
 
-**Databases**
+<br/><br/>
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase)" />
+<p><strong>Tools</strong></p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
 
-\<br/>\<br/>
-
-**Cloud & DevOps**
-
-\<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,githubactions](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx,githubactions)" />
-
-\<br/>\<br/>
-
-**Tools**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma](https://skillicons.dev/icons?i=git,github,vscode,postman,figma)" />
-
-\</div>
+</div>
 
 ---
 
 ## 04 / Engineering Focus
 
-| Area              | Current Learning                  |
-| ----------------- | --------------------------------- |
-| Cloud Engineering | AWS, Docker, Infrastructure       |
-| Agentic AI        | AI Agents, MCP, Tool Integration  |
-| Backend Systems   | FastAPI, Node.js, REST APIs       |
-| Data Engineering  | ETL, Data Pipelines               |
-| System Design     | Distributed Systems, Architecture |
-| Problem Solving   | Data Structures and Algorithms    |
+| Area | Current Learning |
+|---|---|
+| Cloud Engineering | AWS, Docker, Infrastructure |
+| Agentic AI | AI Agents, MCP, Tool Integration |
+| Backend Systems | FastAPI, Node.js, REST APIs |
+| Data Engineering | ETL, Data Pipelines |
+| System Design | Distributed Systems, Architecture |
+| Problem Solving | Data Structures and Algorithms |
 
 ---
 
 ## 05 / Certifications & Learning
 
-**AWS Cloud Practitioner Essentials**
+### AWS Cloud Practitioner Essentials
 
 - AWS Skill Builder
 - Completed: December 17, 2026
@@ -169,11 +174,11 @@ I enjoy learning by building practical applications, turning theoretical concept
 
 [View AWS Learning Course](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7)
 
-**Neo4j Certified Professional**
+### Neo4j Certified Professional
 
 [Neo4j](https://neo4j.com/)
 
-**OpenAI — Responses API and Agents SDK Basics**
+### OpenAI — Responses API and Agents SDK Basics
 
 Completed learning module and skill check.
 
@@ -191,68 +196,70 @@ Completed learning module and skill check.
 
 ## 07 / GitHub Engineering Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img src="./metrics.svg" width="100%" alt="Developer Metrics" />
+<img src="./metrics.svg" width="100%" alt="Developer Metrics" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="./metrics-languages.svg" width="100%" alt="Programming Language Distribution" />
+<img src="./metrics-languages.svg" width="100%" alt="Programming Language Distribution" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="./metrics-habits.svg" width="100%" alt="Coding Habits Infographic" />
+<img src="./metrics-habits.svg" width="100%" alt="Coding Habits Infographic" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="./metrics-projects.svg" width="100%" alt="Projects Dashboard" />
+<img src="./metrics-projects.svg" width="100%" alt="Projects Dashboard" />
 
-\</div>
+</div>
 
 ---
 
 ## 08 / 3D Contribution Graph
 
-\<div align="center">
+<div align="center">
 
-\<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub Contribution Graph" />
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub Contribution Graph" />
 
-\</div>
+</div>
 
 ---
 
 ## 09 / Problem Solving
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Ubuntu&ext=heatmap](https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark\&font=Ubuntu\&ext=heatmap)" width="90%" alt="LeetCode Statistics" />
+<img src="https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=Ubuntu&ext=heatmap" width="90%" alt="LeetCode Statistics" />
 
-\<br/>\<br/>
+<br/><br/>
 
-[View LeetCode Profile](https://leetcode.com/u/N9QOCkH6hI/)
+<a href="https://leetcode.com/u/N9QOCkH6hI/">View LeetCode Profile</a>
 
-\</div>
+</div>
 
 ---
 
 ## 10 / GitShine Achievements
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://gitshine.com/stats/Aravindan-001#badges](https://gitshine.com/stats/Aravindan-001#badges)"> \<img src="[https://gitshine.com/badges/Aravindan-001](https://gitshine.com/badges/Aravindan-001)" alt="GitShine Achievement Badges" /> \</a>
+<a href="https://gitshine.com/stats/Aravindan-001#badges">
+<img src="https://gitshine.com/badges/Aravindan-001" alt="GitShine Achievement Badges" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-[View GitShine Profile](https://gitshine.com/stats/Aravindan-001)
+<a href="https://gitshine.com/stats/Aravindan-001">View GitShine Profile</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:0F172A,100:020617&height=120&section=footer&text=BUILD%20%20%E2%80%A2%20%20LEARN%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=16&fontColor=F8FAFC&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&color=0:164E63,50:0F172A,100:020617\&height=120\&section=footer\&text=BUILD%20%20%E2%80%A2%20%20LEARN%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE\&fontSize=16\&fontColor=F8FAFC\&fontAlignY=55)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,50:0F172A,100:020617&height=120&section=footer&text=BUILD%20%20%E2%80%A2%20%20LEARN%20%20%E2%80%A2%20%20ENGINEER%20%20%E2%80%A2%20%20IMPROVE&fontSize=16&fontColor=F8FAFC&fontAlignY=55" width="100%" />
 
-**Learning by building. Growing through engineering.**
+<strong>Learning by building. Growing through engineering.</strong>
 
-\</div>
+</div>
