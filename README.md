@@ -99,15 +99,21 @@ A project included in my engineering and development portfolio.
 
 ### Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,java,c,dart,php](https://skillicons.dev/icons?i=python,typescript,javascript,java,c,dart,php)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,java,c,dart,php](https://skillicons.dev/icons?i=python,typescript,javascript,java,c,dart,php)" />
+\</p>
 
 ### Frontend & Mobile
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind)" />
+\</p>
 
 ### Backend & API Engineering
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel](https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel](https://skillicons.dev/icons?i=fastapi,nodejs,express,laravel)" />
+\</p>
 
 - REST API Development
 - SQLAlchemy
@@ -116,7 +122,9 @@ A project included in my engineering and development portfolio.
 
 ### Databases & Data Engineering
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase,firebase)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,neo4j,supabase,firebase)" />
+\</p>
 
 - PostgreSQL and relational data modelling
 - MongoDB
@@ -196,30 +204,19 @@ A project included in my engineering and development portfolio.
 
 ## 07 / GitHub Engineering Analytics
 
-\<div align="center">
-&#x20; \<img src="./metrics.svg" width="100%" alt="GitHub metrics" />
-&#x20; \<img src="./metrics-languages.svg" width="49%" alt="Language metrics" />
-&#x20; \<img src="./metrics-habits.svg" width="49%" alt="Contribution habits" />
-&#x20; \<img src="./metrics-projects.svg" width="100%" alt="Project metrics" />
-\</div>
+\<div align="center">   \<img src="./metrics.svg" width="100%" alt="GitHub metrics" />   \<img src="./metrics-languages.svg" width="49%" alt="Language metrics" />   \<img src="./metrics-habits.svg" width="49%" alt="Contribution habits" />   \<img src="./metrics-projects.svg" width="100%" alt="Project metrics" /> \</div>
 
 ---
 
 ## 08 / 3D Contribution Graph
 
-\<div align="center">
-&#x20; \<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub contribution graph" />
-\</div>
+\<div align="center">   \<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub contribution graph" /> \</div>
 
 ---
 
 ## 09 / Problem Solving
 
-\<div align="center">
-&#x20; \<a href="[https://leetcode.com/u/N9QOCkH6hI/](https://leetcode.com/u/N9QOCkH6hI/)">
-&#x20;   \<img src="[https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=JetBrains%20Mono&ext=heatmap](https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark\&font=JetBrains%20Mono\&ext=heatmap)" width="80%" alt="LeetCode statistics" />
-&#x20; \</a>
-\</div>
+\<div align="center">   \<a href="[https://leetcode.com/u/N9QOCkH6hI/](https://leetcode.com/u/N9QOCkH6hI/)">     \<img src="[https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark&font=JetBrains%20Mono&ext=heatmap](https://leetcard.jacoblin.cool/N9QOCkH6hI?theme=dark\&font=JetBrains%20Mono\&ext=heatmap)" width="80%" alt="LeetCode statistics" />   \</a> \</div>
 
 ---
 
