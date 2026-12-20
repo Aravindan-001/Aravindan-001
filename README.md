@@ -204,13 +204,20 @@ A project included in my engineering and development portfolio.
 
 ## 07 / GitHub Engineering Analytics
 
-\<div align="center">   \<img src="./metrics.svg" width="100%" alt="GitHub metrics" />   \<img src="./metrics-languages.svg" width="49%" alt="Language metrics" />   \<img src="./metrics-habits.svg" width="49%" alt="Contribution habits" />   \<img src="./metrics-projects.svg" width="100%" alt="Project metrics" /> \</div>
+\<div align="center">
+&#x20; \<img src="./metrics.svg" width="100%" alt="GitHub metrics" />
+&#x20; \<img src="./metrics-languages.svg" width="49%" alt="Language metrics" />
+&#x20; \<img src="./metrics-habits.svg" width="49%" alt="Contribution habits" />
+&#x20; \<img src="./metrics-projects.svg" width="100%" alt="Project metrics" />
+\</div>
 
 ---
 
 ## 08 / 3D Contribution Graph
 
-\<div align="center">   \<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub contribution graph" /> \</div>
+\<div align="center">
+&#x20; \<img src="./profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D GitHub contribution graph" />
+\</div>
 
 ---
 
