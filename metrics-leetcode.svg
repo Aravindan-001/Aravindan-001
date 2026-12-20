@@ -19,36 +19,36 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0.9529326574945691 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">12</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4143</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="1.2693513383168555 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">16</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4147</text>
                                 </svg>
                                 <span class="title">All</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge easy">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="2.35 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">7</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/980</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="2.6829765545361877 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">8</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/981</text>
                                 </svg>
                                 <span class="title">Easy</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0.6086956521739131 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">4</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2162</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="1.0642329020332717 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">7</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/2164</text>
                                 </svg>
                                 <span class="title">Medium</span>
                             </div>
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0.32867132867132864 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0.32834331337325345 329"/>
                                     <text x="60" y="50" dominant-baseline="central">1</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1001</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1002</text>
                                 </svg>
                                 <span class="title">Hard</span>
                             </div>
@@ -64,14 +64,15 @@
                     </h2>
                     <div class="topics">
                         <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x6</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x5</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x5</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x4</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Database <span class="count">x3</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x2</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Database <span class="count">x4</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x3</span></div>
+                        <div class="label advanced"><span class="dot">⬤</span> Quickselect <span class="count">x1</span></div>
                         <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x1</span></div>
+                        <div class="label advanced"><span class="dot">⬤</span> Divide and Conquer <span class="count">x1</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Breadth-First Search <span class="count">x1</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Recursion <span class="count">x1</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> Two Pointers <span class="count">x1</span></div>
                     </div>
                 </section>
                 <section class="leetcode subsection">
@@ -86,8 +87,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Minimum Genetic Mutation</div>
-                            <div class="date">16 Dec 2026</div>
+                            <div class="title">Second Highest Salary</div>
+                            <div class="date">19 Dec 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -95,8 +96,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Length of Last Word</div>
-                            <div class="date">16 Dec 2026</div>
+                            <div class="title">Tenth Line</div>
+                            <div class="date">19 Dec 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -104,8 +105,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Integer to English Words</div>
-                            <div class="date">15 Dec 2026</div>
+                            <div class="title">Word Frequency</div>
+                            <div class="date">19 Dec 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -113,8 +114,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Integer to Roman</div>
-                            <div class="date">15 Dec 2026</div>
+                            <div class="title">Top K Frequent Elements</div>
+                            <div class="date">19 Dec 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -122,8 +123,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Roman to Integer</div>
-                            <div class="date">15 Dec 2026</div>
+                            <div class="title">Word Frequency</div>
+                            <div class="date">19 Dec 2026</div>
                         </div>
                     </div>
                 </section>
