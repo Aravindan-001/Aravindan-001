@@ -18,7 +18,7 @@
         <text x="353" y="180" fill="#8b949e"
         font-family="Arial" font-size="13">CURRENT STREAK</text>
         <text x="353" y="235" fill="#84cc16"
-        font-family="Arial" font-size="31" font-weight="bold">8 days</text>
+        font-family="Arial" font-size="31" font-weight="bold">0 days</text>
         
         <rect x="626" y="135" width="265" height="145"
         rx="12" fill="#161b22" stroke="#30363d"/>
